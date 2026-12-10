@@ -1,0 +1,64 @@
+[build-system]
+build-backend = 'hatchling.build'
+requires = ['hatchling']
+
+[project]
+name = 'alphagenome_tf'
+description = 'AlphaGenome-TF: fine-tuning AlphaGenome for transcription factor ChIP-seq prediction and variant effect interpretation.'
+readme = 'README.md'
+license = 'Apache-2.0'
+dynamic = ['version']
+requires-python = '>=3.11'
+dependencies = [
+  'absl-py',
+  'h5py',
+  'matplotlib',
+  'numpy',
+  'pandas',
+  'alphagenome',
+  'alphagenome-ft==0.1.5',
+  'pysam',
+  'pyBigWig',
+  'pybedtools',
+  'pyarrow',
+  'pyliftover',
+  'requests',
+  'scikit-learn',
+  'scipy<1.17',
+  'seaborn',
+  'tqdm',
+]
+
+[project.optional-dependencies]
+dev = ['hatch', 'pytest', 'ruff']
+motif = ['memelite>=0.4.0', 'tfmindi>=1.2.0,<2']
+all = [
+  'memelite>=0.4.0',
+  'tfmindi>=1.2.0,<2',
+]
+
+[tool.hatch.version]
+path = 'alphagenome_tf/__init__.py'
+
+[tool.hatch.build.targets.wheel]
+packages = ['alphagenome_tf']
+
+[tool.hatch.envs.default]
+installer = 'uv'
+
+[tool.hatch.envs.check]
+dependencies = [
+  'pyink>=24.3.0',
+  'pylint>=2.6.0',
+]
+detached = true
+
+[tool.hatch.envs.check.scripts]
+fmt = 'pyink alphagenome_tf --check --diff'
+lint = 'pylint alphagenome_tf'
+
+[tool.pyink]
+line-length = 80
+unstable = true
+pyink-indentation = 2
+pyink-use-majority-quotes = true

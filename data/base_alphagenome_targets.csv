@@ -1,0 +1,846 @@
+,name,strand,Assay title,ontology_curie,biosample_name,biosample_type,biosample_life_stage,transcription_factor,data_source,endedness,genetically_modified,nonzero_mean
+216,EFO:0001187 TF ChIP-seq AFF4 genetically modified (insertion) using CRISPR targeting H. sapiens AFF4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,AFF4,encode,single,True,1.0958333015441895
+217,EFO:0001187 TF ChIP-seq AGO2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,AGO2,encode,single,False,1.1765327453613281
+218,EFO:0001187 TF ChIP-seq AHDC1 genetically modified (insertion) using CRISPR targeting H. sapiens AHDC1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,AHDC1,encode,single,True,0.7505130171775818
+219,EFO:0001187 TF ChIP-seq AHR genetically modified (insertion) using CRISPR targeting H. sapiens AHR,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,AHR,encode,single,True,1.0706480741500854
+220,EFO:0001187 TF ChIP-seq AKAP8 genetically modified (insertion) using CRISPR targeting H. sapiens AKAP8,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,AKAP8,encode,single,True,0.9373123049736023
+221,EFO:0001187 TF ChIP-seq ARHGAP35 genetically modified (insertion) using CRISPR targeting H. sapiens ARHGAP35,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ARHGAP35,encode,single,True,0.8258343935012817
+222,EFO:0001187 TF ChIP-seq ARID2 genetically modified (insertion) using CRISPR targeting H. sapiens ARID2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ARID2,encode,single,True,0.7711448669433594
+223,EFO:0001187 TF ChIP-seq ARID3A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ARID3A,encode,single,False,0.9498363733291626
+224,EFO:0001187 TF ChIP-seq ARID3A genetically modified (insertion) using CRISPR targeting H. sapiens ARID3A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ARID3A,encode,single,True,0.7250580787658691
+225,EFO:0001187 TF ChIP-seq ARID4A genetically modified (insertion) using CRISPR targeting H. sapiens ARID4A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ARID4A,encode,single,True,0.7641783952713013
+226,EFO:0001187 TF ChIP-seq ARID4B genetically modified (insertion) using CRISPR targeting H. sapiens ARID4B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ARID4B,encode,single,True,0.9257237315177917
+227,EFO:0001187 TF ChIP-seq ARID5B genetically modified (insertion) using CRISPR targeting H. sapiens ARID5B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ARID5B,encode,single,True,0.8131709098815918
+228,EFO:0001187 TF ChIP-seq ARNT2 genetically modified (insertion) using CRISPR targeting H. sapiens ARNT2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ARNT2,encode,single,True,0.8979248404502869
+229,EFO:0001187 TF ChIP-seq ARNTL genetically modified (insertion) using CRISPR targeting H. sapiens ARNTL,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ARNTL,encode,single,True,0.8796525597572327
+230,EFO:0001187 TF ChIP-seq ASH2L,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ASH2L,encode,single,False,0.7842143177986145
+231,EFO:0001187 TF ChIP-seq ATF1 genetically modified (insertion) using CRISPR targeting H. sapiens ATF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ATF1,encode,single,True,0.7178052663803101
+232,EFO:0001187 TF ChIP-seq ATF2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ATF2,encode,paired,False,0.8266690969467163
+233,EFO:0001187 TF ChIP-seq ATF2 genetically modified (insertion) using CRISPR targeting H. sapiens ATF2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ATF2,encode,single,True,0.8733900785446167
+234,EFO:0001187 TF ChIP-seq ATF3 genetically modified (insertion) using CRISPR targeting H. sapiens ATF3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ATF3,encode,single,True,0.9405274391174316
+235,EFO:0001187 TF ChIP-seq ATF4 genetically modified (insertion) using CRISPR targeting H. sapiens ATF4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ATF4,encode,single,True,0.7163546085357666
+236,EFO:0001187 TF ChIP-seq ATF7,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ATF7,encode,paired,False,0.7905319333076477
+237,EFO:0001187 TF ChIP-seq ATF7 genetically modified (insertion) using CRISPR targeting H. sapiens ATF7,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ATF7,encode,single,True,0.857157289981842
+238,EFO:0001187 TF ChIP-seq ATF7-NPFF genetically modified (insertion) using CRISPR targeting H. sapiens ATF7,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ATF7-NPFF,encode,single,True,0.8894299268722534
+239,EFO:0001187 TF ChIP-seq BATF2 genetically modified (insertion) using CRISPR targeting H. sapiens BATF2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,BATF2,encode,single,True,0.8882627487182617
+240,EFO:0001187 TF ChIP-seq BAZ2A genetically modified (insertion) using CRISPR targeting H. sapiens BAZ2A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,BAZ2A,encode,single,True,0.9506245255470276
+241,EFO:0001187 TF ChIP-seq BCL3 genetically modified (insertion) using CRISPR targeting H. sapiens BCL3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,BCL3,encode,single,True,0.8422386050224304
+242,EFO:0001187 TF ChIP-seq BCL6 genetically modified (insertion) using CRISPR targeting H. sapiens BCL6,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,BCL6,encode,single,True,0.8456039428710938
+243,EFO:0001187 TF ChIP-seq BCLAF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,BCLAF1,encode,paired,False,0.8403931856155396
+244,EFO:0001187 TF ChIP-seq BHLHE40,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,BHLHE40,encode,single,False,0.9407265782356262
+245,EFO:0001187 TF ChIP-seq BORCS8-MEF2B genetically modified (insertion) using CRISPR targeting H. sapiens BORCS8,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,BORCS8-MEF2B,encode,single,True,0.9872255325317383
+246,EFO:0001187 TF ChIP-seq BRCA1 genetically modified (insertion) using CRISPR targeting H. sapiens BRCA1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,BRCA1,encode,single,True,0.9496076107025146
+247,EFO:0001187 TF ChIP-seq BRD4 genetically modified (insertion) using CRISPR targeting H. sapiens BRD4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,BRD4,encode,single,True,0.922921895980835
+248,EFO:0001187 TF ChIP-seq BRF2 genetically modified (insertion) using CRISPR targeting H. sapiens BRF2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,BRF2,encode,single,True,0.8202899694442749
+249,EFO:0001187 TF ChIP-seq CAMTA2 genetically modified (insertion) using CRISPR targeting H. sapiens CAMTA2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CAMTA2,encode,single,True,0.8614745140075684
+250,EFO:0001187 TF ChIP-seq CBFB genetically modified (insertion) using CRISPR targeting H. sapiens CBFB,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CBFB,encode,single,True,0.9547829627990723
+251,EFO:0001187 TF ChIP-seq CBX1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CBX1,encode,single,False,1.7932310104370117
+252,EFO:0001187 TF ChIP-seq CBX5 genetically modified (insertion) using CRISPR targeting H. sapiens CBX5,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CBX5,encode,single,True,1.048087477684021
+253,EFO:0001187 TF ChIP-seq CCDC6 genetically modified (insertion) using CRISPR targeting H. sapiens CCDC6,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CCDC6,encode,single,True,0.8603995442390442
+254,EFO:0001187 TF ChIP-seq CEBPA genetically modified (insertion) using CRISPR targeting H. sapiens CEBPA,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CEBPA,encode,single,True,0.9038640260696411
+255,EFO:0001187 TF ChIP-seq CEBPB,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CEBPB,encode,single,False,1.1806750297546387
+256,EFO:0001187 TF ChIP-seq CEBPD genetically modified (insertion) using CRISPR targeting H. sapiens CEBPD,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CEBPD,encode,single,True,1.1238700151443481
+257,EFO:0001187 TF ChIP-seq CEBPG genetically modified (insertion) using CRISPR targeting H. sapiens CEBPG,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CEBPG,encode,single,True,0.8854897022247314
+258,EFO:0001187 TF ChIP-seq CHD2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CHD2,encode,single,False,1.0124356746673584
+259,EFO:0001187 TF ChIP-seq CHD4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CHD4,encode,single,False,0.8086315393447876
+260,EFO:0001187 TF ChIP-seq CREB1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CREB1,encode,paired,False,0.7679792046546936
+261,EFO:0001187 TF ChIP-seq CREB1 genetically modified (insertion) using CRISPR targeting H. sapiens CREB1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CREB1,encode,single,True,0.6846128702163696
+262,EFO:0001187 TF ChIP-seq CREM,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CREM,encode,single,False,0.7372840642929077
+263,EFO:0001187 TF ChIP-seq CSRNP1 genetically modified (insertion) using CRISPR targeting H. sapiens CSRNP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CSRNP1,encode,single,True,0.7614040970802307
+264,EFO:0001187 TF ChIP-seq CTCF,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CTCF,encode,single,False,1.0367335081100464
+265,EFO:0001187 TF ChIP-seq CTCF genetically modified (insertion) using CRISPR targeting H. sapiens CTCF,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,CTCF,encode,single,True,0.9780106544494629
+266,EFO:0001187 TF ChIP-seq DLX6 genetically modified (insertion) using CRISPR targeting H. sapiens DLX6,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,DLX6,encode,single,True,0.8272435665130615
+267,EFO:0001187 TF ChIP-seq DMAP1 genetically modified (insertion) using CRISPR targeting H. sapiens DMAP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,DMAP1,encode,single,True,0.9408639669418335
+268,EFO:0001187 TF ChIP-seq DNMT1 genetically modified (insertion) using CRISPR targeting H. sapiens DNMT1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,DNMT1,encode,single,True,0.9599778056144714
+269,EFO:0001187 TF ChIP-seq DNMT3B genetically modified (insertion) using CRISPR targeting H. sapiens DNMT3B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,DNMT3B,encode,single,True,0.9800146818161011
+270,EFO:0001187 TF ChIP-seq DPF2 genetically modified (insertion) using CRISPR targeting H. sapiens DPF2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,DPF2,encode,single,True,1.0381863117218018
+271,EFO:0001187 TF ChIP-seq DR1 genetically modified (insertion) using CRISPR targeting H. sapiens DR1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,DR1,encode,single,True,0.7556718587875366
+272,EFO:0001187 TF ChIP-seq DRAP1 genetically modified (insertion) using CRISPR targeting H. sapiens DRAP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,DRAP1,encode,single,True,0.844770073890686
+273,EFO:0001187 TF ChIP-seq DZIP1 genetically modified (insertion) using CRISPR targeting H. sapiens DZIP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,DZIP1,encode,single,True,0.8786128163337708
+274,EFO:0001187 TF ChIP-seq E2F1 genetically modified (insertion) using CRISPR targeting H. sapiens E2F1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,E2F1,encode,single,True,0.7706258296966553
+275,EFO:0001187 TF ChIP-seq E2F4 genetically modified (insertion) using CRISPR targeting H. sapiens E2F4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,E2F4,encode,single,True,0.766048014163971
+276,EFO:0001187 TF ChIP-seq E2F5 genetically modified (insertion) using CRISPR targeting H. sapiens E2F5,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,E2F5,encode,single,True,1.0544836521148682
+277,EFO:0001187 TF ChIP-seq E2F8 genetically modified (insertion) using CRISPR targeting H. sapiens E2F8,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,E2F8,encode,single,True,0.7977742552757263
+278,EFO:0001187 TF ChIP-seq EEA1 genetically modified (insertion) using CRISPR targeting H. sapiens EEA1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,EEA1,encode,single,True,0.9580557346343994
+279,EFO:0001187 TF ChIP-seq EED genetically modified (insertion) using CRISPR targeting H. sapiens EED,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,EED,encode,single,True,0.8560649752616882
+280,EFO:0001187 TF ChIP-seq EGR1 genetically modified (insertion) using CRISPR targeting H. sapiens EGR1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,EGR1,encode,single,True,0.8205860257148743
+281,EFO:0001187 TF ChIP-seq EHMT2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,EHMT2,encode,single,False,0.8669118881225586
+282,EFO:0001187 TF ChIP-seq ELF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ELF1,encode,single,False,1.0358084440231323
+283,EFO:0001187 TF ChIP-seq ELF1 genetically modified (insertion) using CRISPR targeting H. sapiens ELF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ELF1,encode,single,True,0.8516697883605957
+284,EFO:0001187 TF ChIP-seq ELF3 genetically modified (insertion) using CRISPR targeting H. sapiens ELF3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ELF3,encode,single,True,0.9217767715454102
+285,EFO:0001187 TF ChIP-seq ELF4 genetically modified (insertion) using CRISPR targeting H. sapiens ELF4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ELF4,encode,single,True,0.8673814535140991
+286,EFO:0001187 TF ChIP-seq ELK1 genetically modified (insertion) using CRISPR targeting H. sapiens ELK1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ELK1,encode,single,True,0.9412835836410522
+287,EFO:0001187 TF ChIP-seq EP300,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,EP300,encode,single,False,0.7609607577323914
+288,EFO:0001187 TF ChIP-seq EP300 genetically modified (insertion) using CRISPR targeting H. sapiens EP300,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,EP300,encode,single,True,0.7821898460388184
+289,EFO:0001187 TF ChIP-seq ERF genetically modified (insertion) using CRISPR targeting H. sapiens ERF,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ERF,encode,single,True,0.8812923431396484
+290,EFO:0001187 TF ChIP-seq ESRRA genetically modified (insertion) using CRISPR targeting H. sapiens ESRRA,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ESRRA,encode,single,True,0.9067927002906799
+291,EFO:0001187 TF ChIP-seq ETS1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ETS1,encode,single,False,0.9008435606956482
+292,EFO:0001187 TF ChIP-seq ETV4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ETV4,encode,single,False,0.8924592733383179
+293,EFO:0001187 TF ChIP-seq ETV4 genetically modified (insertion) using CRISPR targeting H. sapiens ETV4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ETV4,encode,single,True,0.9367424249649048
+294,EFO:0001187 TF ChIP-seq ETV5 genetically modified (insertion) using CRISPR targeting H. sapiens ETV5,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ETV5,encode,single,True,0.9685952067375183
+295,EFO:0001187 TF ChIP-seq ETV6 genetically modified (insertion) using CRISPR targeting H. sapiens ETV6,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ETV6,encode,single,True,0.9896833896636963
+296,EFO:0001187 TF ChIP-seq EZH2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,EZH2,encode,single,False,0.8167230486869812
+297,EFO:0001187 TF ChIP-seq FBXL19 genetically modified (insertion) using CRISPR targeting H. sapiens FBXL19,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FBXL19,encode,single,True,0.8385319113731384
+298,EFO:0001187 TF ChIP-seq FOSL1 genetically modified (insertion) using CRISPR targeting H. sapiens FOSL1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOSL1,encode,single,True,0.7864099144935608
+299,EFO:0001187 TF ChIP-seq FOSL2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOSL2,encode,single,False,0.9364256262779236
+300,EFO:0001187 TF ChIP-seq FOSL2 genetically modified (insertion) using CRISPR targeting H. sapiens FOSL2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOSL2,encode,single,True,1.1371015310287476
+301,EFO:0001187 TF ChIP-seq FOXA1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXA1,encode,single,False,1.0333880186080933
+302,EFO:0001187 TF ChIP-seq FOXA1 genetically modified (insertion) using CRISPR targeting H. sapiens FOXA1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXA1,encode,single,True,1.0402621030807495
+303,EFO:0001187 TF ChIP-seq FOXA2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXA2,encode,paired,False,0.7824559807777405
+304,EFO:0001187 TF ChIP-seq FOXA2 genetically modified (insertion) using CRISPR targeting H. sapiens FOXA2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXA2,encode,single,True,0.8392978310585022
+305,EFO:0001187 TF ChIP-seq FOXA3 genetically modified (insertion) using CRISPR targeting H. sapiens FOXA3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXA3,encode,single,True,0.8464599251747131
+306,EFO:0001187 TF ChIP-seq FOXC1 genetically modified (insertion) using CRISPR targeting H. sapiens FOXC1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXC1,encode,single,True,0.8601622581481934
+307,EFO:0001187 TF ChIP-seq FOXJ3 genetically modified (insertion) using CRISPR targeting H. sapiens FOXJ3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXJ3,encode,single,True,0.7561543583869934
+308,EFO:0001187 TF ChIP-seq FOXK1 genetically modified (insertion) using CRISPR targeting H. sapiens FOXK1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXK1,encode,single,True,0.8882734775543213
+309,EFO:0001187 TF ChIP-seq FOXO1 genetically modified (insertion) using CRISPR targeting H. sapiens FOXO1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXO1,encode,single,True,0.9055713415145874
+310,EFO:0001187 TF ChIP-seq FOXO4 genetically modified (insertion) using CRISPR targeting H. sapiens FOXO4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXO4,encode,single,True,0.9278377294540405
+311,EFO:0001187 TF ChIP-seq FOXP1 genetically modified (insertion) using CRISPR targeting H. sapiens FOXP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXP1,encode,single,True,0.8943411111831665
+312,EFO:0001187 TF ChIP-seq FOXP4 genetically modified (insertion) using CRISPR targeting H. sapiens FOXP4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXP4,encode,single,True,0.8135387301445007
+313,EFO:0001187 TF ChIP-seq FOXQ1 genetically modified (insertion) using CRISPR targeting H. sapiens FOXQ1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FOXQ1,encode,single,True,0.865361750125885
+314,EFO:0001187 TF ChIP-seq FUS,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,FUS,encode,single,False,1.128843903541565
+315,EFO:0001187 TF ChIP-seq GABPA,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GABPA,encode,single,False,1.1296805143356323
+316,EFO:0001187 TF ChIP-seq GABPA genetically modified (insertion) using CRISPR targeting H. sapiens GABPA,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GABPA,encode,single,True,0.7817407846450806
+317,EFO:0001187 TF ChIP-seq GABPB1 genetically modified (insertion) using CRISPR targeting H. sapiens GABPB1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GABPB1,encode,single,True,0.9527495503425598
+318,EFO:0001187 TF ChIP-seq GATA2 genetically modified (insertion) using CRISPR targeting H. sapiens GATA2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GATA2,encode,single,True,0.7664991617202759
+319,EFO:0001187 TF ChIP-seq GATA4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GATA4,encode,single,False,0.9864453077316284
+320,EFO:0001187 TF ChIP-seq GATAD1 genetically modified (insertion) using CRISPR targeting H. sapiens GATAD1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GATAD1,encode,single,True,0.8292107582092285
+321,EFO:0001187 TF ChIP-seq GATAD2A genetically modified (insertion) using CRISPR targeting H. sapiens GATAD2A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GATAD2A,encode,single,True,0.8691539764404297
+322,EFO:0001187 TF ChIP-seq GATAD2B genetically modified (insertion) using CRISPR targeting H. sapiens GATAD2B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GATAD2B,encode,single,True,0.8008445501327515
+323,EFO:0001187 TF ChIP-seq GFI1 genetically modified (insertion) using CRISPR targeting H. sapiens GFI1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GFI1,encode,single,True,0.7213774919509888
+324,EFO:0001187 TF ChIP-seq GLI4 genetically modified (insertion) using CRISPR targeting H. sapiens GLI4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GLI4,encode,single,True,0.7912455201148987
+325,EFO:0001187 TF ChIP-seq GLYR1 genetically modified (insertion) using CRISPR targeting H. sapiens GLYR1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GLYR1,encode,single,True,0.931145429611206
+326,EFO:0001187 TF ChIP-seq GMEB1 genetically modified (insertion) using CRISPR targeting H. sapiens GMEB1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GMEB1,encode,single,True,0.7963158488273621
+327,EFO:0001187 TF ChIP-seq GMEB2 genetically modified (insertion) using CRISPR targeting H. sapiens GMEB2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GMEB2,encode,single,True,1.02279531955719
+328,EFO:0001187 TF ChIP-seq GPBP1L1 genetically modified (insertion) using CRISPR targeting H. sapiens GPBP1L1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GPBP1L1,encode,single,True,0.8342117667198181
+329,EFO:0001187 TF ChIP-seq GZF1 genetically modified (insertion) using CRISPR targeting H. sapiens GZF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,GZF1,encode,single,True,0.825830340385437
+330,EFO:0001187 TF ChIP-seq HBP1 genetically modified (insertion) using CRISPR targeting H. sapiens HBP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HBP1,encode,single,True,1.2320542335510254
+331,EFO:0001187 TF ChIP-seq HCFC1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HCFC1,encode,single,False,1.038496971130371
+332,EFO:0001187 TF ChIP-seq HDAC1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HDAC1,encode,single,False,0.8245723843574524
+333,EFO:0001187 TF ChIP-seq HDAC1 genetically modified (insertion) using CRISPR targeting H. sapiens HDAC1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HDAC1,encode,single,True,0.737365186214447
+334,EFO:0001187 TF ChIP-seq HDAC2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HDAC2,encode,single,False,1.0571244955062866
+335,EFO:0001187 TF ChIP-seq HDAC2 genetically modified (insertion) using CRISPR targeting H. sapiens HDAC2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HDAC2,encode,single,True,0.8557186126708984
+336,EFO:0001187 TF ChIP-seq HES4 genetically modified (insertion) using CRISPR targeting H. sapiens HES4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HES4,encode,single,True,0.9328177571296692
+337,EFO:0001187 TF ChIP-seq HHEX genetically modified (insertion) using CRISPR targeting H. sapiens HHEX,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HHEX,encode,single,True,0.9259557723999023
+338,EFO:0001187 TF ChIP-seq HIC2 genetically modified (insertion) using CRISPR targeting H. sapiens HIC2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HIC2,encode,single,True,0.8527292609214783
+339,EFO:0001187 TF ChIP-seq HINFP genetically modified (insertion) using CRISPR targeting H. sapiens HINFP,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HINFP,encode,single,True,0.9859409332275391
+340,EFO:0001187 TF ChIP-seq HIVEP1 genetically modified (insertion) using CRISPR targeting H. sapiens HIVEP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HIVEP1,encode,single,True,0.9267089366912842
+341,EFO:0001187 TF ChIP-seq HLF genetically modified (insertion) using CRISPR targeting H. sapiens HLF,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HLF,encode,single,True,0.7414057850837708
+342,EFO:0001187 TF ChIP-seq HMG20A genetically modified (insertion) using CRISPR targeting H. sapiens HMG20A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HMG20A,encode,single,True,0.9154618978500366
+343,EFO:0001187 TF ChIP-seq HMG20B genetically modified (insertion) using CRISPR targeting H. sapiens HMG20B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HMG20B,encode,single,True,0.912163257598877
+344,EFO:0001187 TF ChIP-seq HMGA1 genetically modified (insertion) using CRISPR targeting H. sapiens HMGA1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HMGA1,encode,single,True,0.9891459941864014
+345,EFO:0001187 TF ChIP-seq HMGXB3 genetically modified (insertion) using CRISPR targeting H. sapiens HMGXB3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HMGXB3,encode,single,True,0.8381025195121765
+346,EFO:0001187 TF ChIP-seq HMGXB4 genetically modified (insertion) using CRISPR targeting H. sapiens HMGXB4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HMGXB4,encode,single,True,0.7631290555000305
+347,EFO:0001187 TF ChIP-seq HNF1A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HNF1A,encode,single,False,0.8505245447158813
+348,EFO:0001187 TF ChIP-seq HNF1A genetically modified (insertion) using CRISPR targeting H. sapiens HNF1A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HNF1A,encode,single,True,0.8400798439979553
+349,EFO:0001187 TF ChIP-seq HNF1B genetically modified (insertion) using CRISPR targeting H. sapiens HNF1B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HNF1B,encode,single,True,0.7699143886566162
+350,EFO:0001187 TF ChIP-seq HNF4A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HNF4A,encode,single,False,2.1114625930786133
+351,EFO:0001187 TF ChIP-seq HNF4A genetically modified (insertion) using CRISPR targeting H. sapiens HNF4A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HNF4A,encode,single,True,0.7774928212165833
+352,EFO:0001187 TF ChIP-seq HNF4G,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HNF4G,encode,single,False,0.8917911052703857
+353,EFO:0001187 TF ChIP-seq HNF4G genetically modified (insertion) using CRISPR targeting H. sapiens HNF4G,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HNF4G,encode,single,True,0.9067245721817017
+354,EFO:0001187 TF ChIP-seq HNRNPL,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HNRNPL,encode,single,False,1.1379462480545044
+355,EFO:0001187 TF ChIP-seq HOMEZ genetically modified (insertion) using CRISPR targeting H. sapiens HOMEZ,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HOMEZ,encode,single,True,1.0409910678863525
+356,EFO:0001187 TF ChIP-seq HOXA10 genetically modified (insertion) using CRISPR targeting H. sapiens HOXA10,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HOXA10,encode,single,True,0.7787760496139526
+357,EFO:0001187 TF ChIP-seq HOXA3 genetically modified (insertion) using CRISPR targeting H. sapiens HOXA3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HOXA3,encode,single,True,0.9468487501144409
+358,EFO:0001187 TF ChIP-seq HOXA5 genetically modified (insertion) using CRISPR targeting H. sapiens HOXA5,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HOXA5,encode,single,True,0.895253598690033
+359,EFO:0001187 TF ChIP-seq HOXA9 genetically modified (insertion) using CRISPR targeting H. sapiens HOXA9,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HOXA9,encode,single,True,0.8470037579536438
+360,EFO:0001187 TF ChIP-seq HOXD1 genetically modified (insertion) using CRISPR targeting H. sapiens HOXD1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,HOXD1,encode,single,True,0.949165940284729
+361,EFO:0001187 TF ChIP-seq IKZF5 genetically modified (insertion) using CRISPR targeting H. sapiens IKZF5,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,IKZF5,encode,single,True,0.9536506533622742
+362,EFO:0001187 TF ChIP-seq IRF2 genetically modified (insertion) using CRISPR targeting H. sapiens IRF2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,IRF2,encode,single,True,0.996667206287384
+363,EFO:0001187 TF ChIP-seq IRF5 genetically modified (insertion) using CRISPR targeting H. sapiens IRF5,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,IRF5,encode,single,True,0.8235814571380615
+364,EFO:0001187 TF ChIP-seq IRF9 genetically modified (insertion) using CRISPR targeting H. sapiens IRF9,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,IRF9,encode,single,True,0.862970232963562
+365,EFO:0001187 TF ChIP-seq IRX3 genetically modified (insertion) using CRISPR targeting H. sapiens IRX3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,IRX3,encode,single,True,0.9514657258987427
+366,EFO:0001187 TF ChIP-seq ISL2 genetically modified (insertion) using CRISPR targeting H. sapiens ISL2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ISL2,encode,single,True,0.7776180505752563
+367,EFO:0001187 TF ChIP-seq JRK genetically modified (insertion) using CRISPR targeting H. sapiens JRK,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,JRK,encode,single,True,0.7808650135993958
+368,EFO:0001187 TF ChIP-seq JUN,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,JUN,encode,single,False,0.9719169735908508
+369,EFO:0001187 TF ChIP-seq JUN genetically modified (insertion) using CRISPR targeting H. sapiens JUN,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,JUN,encode,single,True,0.9014906287193298
+370,EFO:0001187 TF ChIP-seq JUNB genetically modified (insertion) using CRISPR targeting H. sapiens JUNB,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,JUNB,encode,single,True,0.7203683853149414
+371,EFO:0001187 TF ChIP-seq JUND,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,JUND,encode,single,False,0.7910395860671997
+372,EFO:0001187 TF ChIP-seq JUND genetically modified (insertion) using CRISPR targeting H. sapiens JUND,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,JUND,encode,single,True,0.8167651295661926
+373,EFO:0001187 TF ChIP-seq KAT7 genetically modified (insertion) using CRISPR targeting H. sapiens KAT7,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KAT7,encode,single,True,0.9321450591087341
+374,EFO:0001187 TF ChIP-seq KAT8 genetically modified (insertion) using CRISPR targeting H. sapiens KAT8,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KAT8,encode,single,True,0.8809491991996765
+375,EFO:0001187 TF ChIP-seq KDM1A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KDM1A,encode,single,False,0.7607282400131226
+376,EFO:0001187 TF ChIP-seq KDM1A genetically modified (insertion) using CRISPR targeting H. sapiens KDM1A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KDM1A,encode,single,True,1.1691986322402954
+377,EFO:0001187 TF ChIP-seq KDM2A genetically modified (insertion) using CRISPR targeting H. sapiens KDM2A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KDM2A,encode,single,True,1.291098952293396
+378,EFO:0001187 TF ChIP-seq KDM3A genetically modified (insertion) using CRISPR targeting H. sapiens KDM3A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KDM3A,encode,single,True,0.9718155264854431
+379,EFO:0001187 TF ChIP-seq KDM4B genetically modified (insertion) using CRISPR targeting H. sapiens KDM4B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KDM4B,encode,single,True,1.1509298086166382
+380,EFO:0001187 TF ChIP-seq KDM5A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KDM5A,encode,single,False,0.7970802187919617
+381,EFO:0001187 TF ChIP-seq KDM5B genetically modified (insertion) using CRISPR targeting H. sapiens KDM5B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KDM5B,encode,single,True,0.8047557473182678
+382,EFO:0001187 TF ChIP-seq KDM6A genetically modified (insertion) using CRISPR targeting H. sapiens KDM6A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KDM6A,encode,single,True,1.0480748414993286
+383,EFO:0001187 TF ChIP-seq KLF11 genetically modified (insertion) using CRISPR targeting H. sapiens KLF11,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KLF11,encode,single,True,0.9424619078636169
+384,EFO:0001187 TF ChIP-seq KLF12 genetically modified (insertion) using CRISPR targeting H. sapiens KLF12,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KLF12,encode,single,True,0.9071261882781982
+385,EFO:0001187 TF ChIP-seq KLF16 genetically modified (insertion) using CRISPR targeting H. sapiens KLF16,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KLF16,encode,single,True,0.8868481516838074
+386,EFO:0001187 TF ChIP-seq KLF6 genetically modified (insertion) using CRISPR targeting H. sapiens KLF6,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KLF6,encode,single,True,1.141614556312561
+387,EFO:0001187 TF ChIP-seq KLF9 genetically modified (insertion) using CRISPR targeting H. sapiens KLF9,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KLF9,encode,single,True,1.1526613235473633
+388,EFO:0001187 TF ChIP-seq KMT2A genetically modified (insertion) using CRISPR targeting H. sapiens KMT2A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KMT2A,encode,single,True,0.9038779139518738
+389,EFO:0001187 TF ChIP-seq KMT2B genetically modified (insertion) using CRISPR targeting H. sapiens KMT2B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,KMT2B,encode,single,True,0.8935264945030212
+390,EFO:0001187 TF ChIP-seq LBX2 genetically modified (insertion) using CRISPR targeting H. sapiens LBX2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,LBX2,encode,single,True,1.0390533208847046
+391,EFO:0001187 TF ChIP-seq LCOR genetically modified (insertion) using CRISPR targeting H. sapiens LCOR,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,LCOR,encode,single,True,0.9788844585418701
+392,EFO:0001187 TF ChIP-seq LCORL genetically modified (insertion) using CRISPR targeting H. sapiens LCORL,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,LCORL,encode,single,True,0.7449824213981628
+393,EFO:0001187 TF ChIP-seq LIN54 genetically modified (insertion) using CRISPR targeting H. sapiens LIN54,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,LIN54,encode,single,True,0.668507993221283
+394,EFO:0001187 TF ChIP-seq MAFF,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MAFF,encode,single,False,1.0693044662475586
+395,EFO:0001187 TF ChIP-seq MAFK,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MAFK,encode,single,False,0.7592166662216187
+396,EFO:0001187 TF ChIP-seq MAX,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MAX,encode,single,False,0.7345672845840454
+397,EFO:0001187 TF ChIP-seq MAX genetically modified (insertion) using CRISPR targeting H. sapiens MAX,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MAX,encode,single,True,0.7718337774276733
+398,EFO:0001187 TF ChIP-seq MAZ,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MAZ,encode,single,False,0.9855629205703735
+399,EFO:0001187 TF ChIP-seq MAZ genetically modified (insertion) using CRISPR targeting H. sapiens MAZ,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MAZ,encode,single,True,0.9352207779884338
+400,EFO:0001187 TF ChIP-seq MBD1 genetically modified (insertion) using CRISPR targeting H. sapiens MBD1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MBD1,encode,single,True,0.767863929271698
+401,EFO:0001187 TF ChIP-seq MED1 genetically modified (insertion) using CRISPR targeting H. sapiens MED1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MED1,encode,single,True,0.7506836652755737
+402,EFO:0001187 TF ChIP-seq MED13 genetically modified (insertion) using CRISPR targeting H. sapiens MED13,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MED13,encode,single,True,0.9461348056793213
+403,EFO:0001187 TF ChIP-seq MEF2A genetically modified (insertion) using CRISPR targeting H. sapiens MEF2A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MEF2A,encode,single,True,0.9211391806602478
+404,EFO:0001187 TF ChIP-seq MEF2D genetically modified (insertion) using CRISPR targeting H. sapiens MEF2D,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MEF2D,encode,single,True,0.7733360528945923
+405,EFO:0001187 TF ChIP-seq MEIS1 genetically modified (insertion) using CRISPR targeting H. sapiens MEIS1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MEIS1,encode,single,True,0.8699821829795837
+406,EFO:0001187 TF ChIP-seq MEIS2 genetically modified (insertion) using CRISPR targeting H. sapiens MEIS2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MEIS2,encode,single,True,0.9746242761611938
+407,EFO:0001187 TF ChIP-seq MGA genetically modified (insertion) using CRISPR targeting H. sapiens MGA,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MGA,encode,single,True,0.6775913834571838
+408,EFO:0001187 TF ChIP-seq MIER2 genetically modified (insertion) using CRISPR targeting H. sapiens MIER2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MIER2,encode,single,True,0.8854577541351318
+409,EFO:0001187 TF ChIP-seq MIER3 genetically modified (insertion) using CRISPR targeting H. sapiens MIER3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MIER3,encode,single,True,1.0941529273986816
+410,EFO:0001187 TF ChIP-seq MIXL1 genetically modified (insertion) using CRISPR targeting H. sapiens MIXL1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MIXL1,encode,single,True,0.9499257802963257
+411,EFO:0001187 TF ChIP-seq MLX genetically modified (insertion) using CRISPR targeting H. sapiens MLX,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MLX,encode,single,True,0.9276852607727051
+412,EFO:0001187 TF ChIP-seq MNT,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MNT,encode,paired,False,0.7852568626403809
+413,EFO:0001187 TF ChIP-seq MNX1 genetically modified (insertion) using CRISPR targeting H. sapiens MNX1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MNX1,encode,single,True,0.8986279964447021
+414,EFO:0001187 TF ChIP-seq MTA1 genetically modified (insertion) using CRISPR targeting H. sapiens MTA1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MTA1,encode,single,True,0.916018009185791
+415,EFO:0001187 TF ChIP-seq MTERF2 genetically modified (insertion) using CRISPR targeting MTERF2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MTERF2,encode,single,True,0.9842692613601685
+416,EFO:0001187 TF ChIP-seq MTERF4 genetically modified (insertion) using CRISPR targeting H. sapiens MTERF4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MTERF4,encode,single,True,0.8370930552482605
+417,EFO:0001187 TF ChIP-seq MTF2 genetically modified (insertion) using CRISPR targeting H. sapiens MTF2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MTF2,encode,single,True,0.8092882037162781
+418,EFO:0001187 TF ChIP-seq MXD1 genetically modified (insertion) using CRISPR targeting H. sapiens MXD1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MXD1,encode,single,True,0.8651670813560486
+419,EFO:0001187 TF ChIP-seq MXD3 genetically modified (insertion) using CRISPR targeting H. sapiens MXD3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MXD3,encode,single,True,0.9163497090339661
+420,EFO:0001187 TF ChIP-seq MXD4 genetically modified (insertion) using CRISPR targeting H. sapiens MXD4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MXD4,encode,single,True,0.8524300456047058
+421,EFO:0001187 TF ChIP-seq MXI1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MXI1,encode,single,False,0.8685661554336548
+422,EFO:0001187 TF ChIP-seq MYBL2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MYBL2,encode,single,False,0.7688246965408325
+423,EFO:0001187 TF ChIP-seq MYBL2 genetically modified (insertion) using CRISPR targeting H. sapiens MYBL2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MYBL2,encode,single,True,0.8381991982460022
+424,EFO:0001187 TF ChIP-seq MYC genetically modified (insertion) using CRISPR targeting H. sapiens MYC,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MYC,encode,single,True,0.975422739982605
+425,EFO:0001187 TF ChIP-seq MYPOP genetically modified (insertion) using CRISPR targeting H. sapiens MYPOP,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,MYPOP,encode,single,True,0.7448338270187378
+426,EFO:0001187 TF ChIP-seq NACC2 genetically modified (insertion) using CRISPR targeting H. sapiens NACC2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NACC2,encode,single,True,0.7920827865600586
+427,EFO:0001187 TF ChIP-seq NAIF1 genetically modified (insertion) using CRISPR targeting H. sapiens NAIF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NAIF1,encode,single,True,0.719649076461792
+428,EFO:0001187 TF ChIP-seq NCOA1 genetically modified (insertion) using CRISPR targeting H. sapiens NCOA1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NCOA1,encode,single,True,0.8247124552726746
+429,EFO:0001187 TF ChIP-seq NCOA2 genetically modified (insertion) using CRISPR targeting H. sapiens NCOA2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NCOA2,encode,single,True,0.7357525825500488
+430,EFO:0001187 TF ChIP-seq NCOR1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NCOR1,encode,single,False,0.8372277617454529
+431,EFO:0001187 TF ChIP-seq NFAT5 genetically modified (insertion) using CRISPR targeting H. sapiens NFAT5,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NFAT5,encode,single,True,0.9975798726081848
+432,EFO:0001187 TF ChIP-seq NFE2L2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NFE2L2,encode,single,False,0.9190858006477356
+433,EFO:0001187 TF ChIP-seq NFIA genetically modified (insertion) using CRISPR targeting H. sapiens NFIA,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NFIA,encode,single,True,0.8611992597579956
+434,EFO:0001187 TF ChIP-seq NFIC,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NFIC,encode,single,False,0.8097487688064575
+435,EFO:0001187 TF ChIP-seq NFIL3 genetically modified (insertion) using CRISPR targeting H. sapiens NFIL3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NFIL3,encode,single,True,1.0022056102752686
+436,EFO:0001187 TF ChIP-seq NFKB2 genetically modified (insertion) using CRISPR targeting H. sapiens NFKB2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NFKB2,encode,single,True,0.9625778794288635
+437,EFO:0001187 TF ChIP-seq NFKBIZ genetically modified (insertion) using CRISPR targeting H. sapiens NFKBIZ,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NFKBIZ,encode,single,True,1.133967399597168
+438,EFO:0001187 TF ChIP-seq NFYA genetically modified (insertion) using CRISPR targeting H. sapiens NFYA,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NFYA,encode,single,True,0.7736610174179077
+439,EFO:0001187 TF ChIP-seq NFYB genetically modified (insertion) using CRISPR targeting H. sapiens NFYB,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NFYB,encode,single,True,0.8818619251251221
+440,EFO:0001187 TF ChIP-seq NFYC genetically modified (insertion) using CRISPR targeting H. sapiens NFYC,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NFYC,encode,single,True,0.7825515866279602
+441,EFO:0001187 TF ChIP-seq NKX3-1 genetically modified (insertion) using CRISPR targeting H. sapiens NKX3-1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NKX3-1,encode,single,True,0.8665351271629333
+442,EFO:0001187 TF ChIP-seq NONO,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NONO,encode,single,False,1.1426379680633545
+443,EFO:0001187 TF ChIP-seq NONO genetically modified (insertion) using CRISPR targeting H. sapiens NONO,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NONO,encode,single,True,0.7481790781021118
+444,EFO:0001187 TF ChIP-seq NR0B2 genetically modified (insertion) using CRISPR targeting H. sapiens NR0B2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NR0B2,encode,single,True,0.9056433439254761
+445,EFO:0001187 TF ChIP-seq NR2C2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NR2C2,encode,single,False,1.3596266508102417
+446,EFO:0001187 TF ChIP-seq NR2C2 genetically modified (insertion) using CRISPR targeting H. sapiens NR2C2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NR2C2,encode,single,True,0.7738513350486755
+447,EFO:0001187 TF ChIP-seq NR2F1 genetically modified (insertion) using CRISPR targeting H. sapiens NR2F1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NR2F1,encode,paired,True,0.7655856013298035
+448,EFO:0001187 TF ChIP-seq NR2F2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NR2F2,encode,single,False,0.8991380333900452
+449,EFO:0001187 TF ChIP-seq NR2F6,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NR2F6,encode,single,False,0.8041383028030396
+450,EFO:0001187 TF ChIP-seq NR2F6 genetically modified (insertion) using CRISPR targeting H. sapiens NR2F6,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NR2F6,encode,single,True,0.9790191650390625
+451,EFO:0001187 TF ChIP-seq NR5A1 genetically modified (insertion) using CRISPR targeting H. sapiens NR5A1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NR5A1,encode,single,True,0.7186427116394043
+452,EFO:0001187 TF ChIP-seq NRF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NRF1,encode,single,False,0.9646556973457336
+453,EFO:0001187 TF ChIP-seq NRF1 genetically modified (insertion) using CRISPR targeting H. sapiens NRF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NRF1,encode,single,True,0.8005531430244446
+454,EFO:0001187 TF ChIP-seq NRL genetically modified (insertion) using CRISPR targeting H. sapiens NRL,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,NRL,encode,single,True,0.9735866785049438
+455,EFO:0001187 TF ChIP-seq ONECUT1 genetically modified (insertion) using CRISPR targeting H. sapiens ONECUT1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ONECUT1,encode,single,True,0.790457546710968
+456,EFO:0001187 TF ChIP-seq ONECUT2 genetically modified (insertion) using CRISPR targeting H. sapiens ONECUT2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ONECUT2,encode,single,True,0.9098708629608154
+457,EFO:0001187 TF ChIP-seq PATZ1 genetically modified (insertion) using CRISPR targeting H. sapiens PATZ1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PATZ1,encode,single,True,0.9359710216522217
+458,EFO:0001187 TF ChIP-seq PAX8 genetically modified (insertion) using CRISPR targeting H. sapiens PAX8,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PAX8,encode,single,True,0.9743540287017822
+459,EFO:0001187 TF ChIP-seq PAXIP1 genetically modified (insertion) using CRISPR targeting H. sapiens PAXIP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PAXIP1,encode,single,True,0.8004417419433594
+460,EFO:0001187 TF ChIP-seq PBX2 genetically modified (insertion) using CRISPR targeting H. sapiens PBX2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PBX2,encode,single,True,0.881749153137207
+461,EFO:0001187 TF ChIP-seq PCBP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PCBP1,encode,single,False,1.2073887586593628
+462,EFO:0001187 TF ChIP-seq PHF20 genetically modified (insertion) using CRISPR targeting H. sapiens PHF20,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PHF20,encode,single,True,0.769675076007843
+463,EFO:0001187 TF ChIP-seq PHF21A genetically modified (insertion) using CRISPR targeting H. sapiens PHF21A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PHF21A,encode,single,True,0.6937996745109558
+464,EFO:0001187 TF ChIP-seq PHF5A genetically modified (insertion) using CRISPR targeting H. sapiens PHF5A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PHF5A,encode,single,True,1.83791983127594
+465,EFO:0001187 TF ChIP-seq PHF8 genetically modified (insertion) using CRISPR targeting H. sapiens PHF8,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PHF8,encode,single,True,0.874377965927124
+466,EFO:0001187 TF ChIP-seq PITX1 genetically modified (insertion) using CRISPR targeting H. sapiens PITX1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PITX1,encode,single,True,0.7807844877243042
+467,EFO:0001187 TF ChIP-seq POGK genetically modified (insertion) using CRISPR targeting H. sapiens POGK,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,POGK,encode,single,True,0.8230445384979248
+468,EFO:0001187 TF ChIP-seq POGZ genetically modified (insertion) using CRISPR targeting H. sapiens POGZ,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,POGZ,encode,single,True,0.755085289478302
+469,EFO:0001187 TF ChIP-seq POLR2A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,POLR2A,encode,single,False,1.2048081159591675
+470,EFO:0001187 TF ChIP-seq POLR2AphosphoS2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,POLR2AphosphoS2,encode,single,False,1.0297231674194336
+471,EFO:0001187 TF ChIP-seq POLR2AphosphoS5,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,POLR2AphosphoS5,encode,single,False,0.9985802173614502
+472,EFO:0001187 TF ChIP-seq POLR2G,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,POLR2G,encode,single,False,1.722925066947937
+473,EFO:0001187 TF ChIP-seq POU2F1 genetically modified (insertion) using CRISPR targeting H. sapiens POU2F1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,POU2F1,encode,single,True,0.8800401091575623
+474,EFO:0001187 TF ChIP-seq PPARG genetically modified (insertion) using CRISPR targeting H. sapiens PPARG,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PPARG,encode,single,True,0.8973637819290161
+475,EFO:0001187 TF ChIP-seq PRDM10 genetically modified (insertion) using CRISPR targeting H. sapiens PRDM10,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PRDM10,encode,single,True,1.074041485786438
+476,EFO:0001187 TF ChIP-seq PRDM15 genetically modified (insertion) using CRISPR targeting H. sapiens PRDM15,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PRDM15,encode,single,True,0.7786188721656799
+477,EFO:0001187 TF ChIP-seq PRMT3 genetically modified (insertion) using CRISPR targeting H. sapiens PRMT3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PRMT3,encode,single,True,1.0405604839324951
+478,EFO:0001187 TF ChIP-seq PROX1 genetically modified (insertion) using CRISPR targeting H. sapiens PROX1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,PROX1,encode,single,True,0.7121201157569885
+479,EFO:0001187 TF ChIP-seq RAD21,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RAD21,encode,single,False,0.7698554992675781
+480,EFO:0001187 TF ChIP-seq RAD21 genetically modified (insertion) using CRISPR targeting H. sapiens RAD21,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RAD21,encode,paired,True,0.7914780378341675
+481,EFO:0001187 TF ChIP-seq RAD51,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RAD51,encode,paired,False,0.8011700510978699
+482,EFO:0001187 TF ChIP-seq RARA genetically modified (insertion) using CRISPR targeting H. sapiens RARA,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RARA,encode,single,True,0.9285250902175903
+483,EFO:0001187 TF ChIP-seq RBFOX2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RBFOX2,encode,single,False,1.998249888420105
+484,EFO:0001187 TF ChIP-seq RBM22,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RBM22,encode,single,False,1.1799737215042114
+485,EFO:0001187 TF ChIP-seq RBPJ genetically modified (insertion) using CRISPR targeting H. sapiens RBPJ,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RBPJ,encode,single,True,0.8219013810157776
+486,EFO:0001187 TF ChIP-seq RCOR2 genetically modified (insertion) using CRISPR targeting H. sapiens RCOR2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RCOR2,encode,single,True,0.9226512312889099
+487,EFO:0001187 TF ChIP-seq REL genetically modified (insertion) using CRISPR targeting H. sapiens REL,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,REL,encode,single,True,1.0532374382019043
+488,EFO:0001187 TF ChIP-seq REPIN1 genetically modified (insertion) using CRISPR targeting H. sapiens REPIN1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,REPIN1,encode,single,True,0.925352931022644
+489,EFO:0001187 TF ChIP-seq RERE genetically modified (insertion) using CRISPR targeting H. sapiens RERE,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RERE,encode,single,True,1.0478590726852417
+490,EFO:0001187 TF ChIP-seq REST,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,REST,encode,single,False,0.7586206793785095
+491,EFO:0001187 TF ChIP-seq RFX1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RFX1,encode,paired,False,0.7884061932563782
+492,EFO:0001187 TF ChIP-seq RFX3 genetically modified (insertion) using CRISPR targeting H. sapiens RFX3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RFX3,encode,single,True,0.8227242827415466
+493,EFO:0001187 TF ChIP-seq RFX5,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RFX5,encode,single,False,0.9266942739486694
+494,EFO:0001187 TF ChIP-seq RFXANK genetically modified (insertion) using CRISPR targeting H. sapiens RFXANK,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RFXANK,encode,single,True,0.9498895406723022
+495,EFO:0001187 TF ChIP-seq RFXAP genetically modified (insertion) using CRISPR targeting H. sapiens RFXAP,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RFXAP,encode,single,True,0.7844979166984558
+496,EFO:0001187 TF ChIP-seq RNF2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RNF2,encode,paired,False,0.816886305809021
+497,EFO:0001187 TF ChIP-seq RREB1 genetically modified (insertion) using CRISPR targeting H. sapiens RREB1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RREB1,encode,single,True,1.0106076002120972
+498,EFO:0001187 TF ChIP-seq RXRA,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RXRA,encode,single,False,1.197197437286377
+499,EFO:0001187 TF ChIP-seq RXRA genetically modified (insertion) using CRISPR targeting H. sapiens RXRA,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RXRA,encode,single,True,1.1213041543960571
+500,EFO:0001187 TF ChIP-seq RXRB genetically modified (insertion) using CRISPR targeting H. sapiens RXRB,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,RXRB,encode,single,True,0.8612909913063049
+501,EFO:0001187 TF ChIP-seq SAFB2 genetically modified (insertion) using CRISPR targeting H. sapiens SAFB2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SAFB2,encode,single,True,1.031803011894226
+502,EFO:0001187 TF ChIP-seq SALL1 genetically modified (insertion) using CRISPR targeting H. sapiens SALL1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SALL1,encode,single,True,0.9423276782035828
+503,EFO:0001187 TF ChIP-seq SALL2 genetically modified (insertion) using CRISPR targeting H. sapiens SALL2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SALL2,encode,single,True,0.9552118182182312
+504,EFO:0001187 TF ChIP-seq SAP130 genetically modified (insertion) using CRISPR targeting H. sapiens SAP130,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SAP130,encode,single,True,1.1284693479537964
+505,EFO:0001187 TF ChIP-seq SFPQ genetically modified (insertion) using CRISPR targeting H. sapiens SFPQ,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SFPQ,encode,single,True,0.7817854881286621
+506,EFO:0001187 TF ChIP-seq SIN3A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SIN3A,encode,single,False,1.0873051881790161
+507,EFO:0001187 TF ChIP-seq SIX1 genetically modified (insertion) using CRISPR targeting H. sapiens SIX1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SIX1,encode,single,True,0.9503000378608704
+508,EFO:0001187 TF ChIP-seq SIX4 genetically modified (insertion) using CRISPR targeting H. sapiens SIX4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SIX4,encode,single,True,0.9222257733345032
+509,EFO:0001187 TF ChIP-seq SKI,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SKI,encode,paired,False,0.8008700609207153
+510,EFO:0001187 TF ChIP-seq SKIL genetically modified (insertion) using CRISPR targeting H. sapiens SKIL,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SKIL,encode,single,True,0.7631751298904419
+511,EFO:0001187 TF ChIP-seq SMAD1 genetically modified (insertion) using CRISPR targeting H. sapiens SMAD1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SMAD1,encode,single,True,0.986376166343689
+512,EFO:0001187 TF ChIP-seq SMAD3 genetically modified (insertion) using CRISPR targeting H. sapiens SMAD3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SMAD3,encode,single,True,1.0293339490890503
+513,EFO:0001187 TF ChIP-seq SMAD4 genetically modified (insertion) using CRISPR targeting H. sapiens SMAD4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SMAD4,encode,single,True,0.9015190601348877
+514,EFO:0001187 TF ChIP-seq SMAD7 genetically modified (insertion) using CRISPR targeting H. sapiens SMAD7,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SMAD7,encode,single,True,0.752911388874054
+515,EFO:0001187 TF ChIP-seq SMC3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SMC3,encode,single,False,0.9092524647712708
+516,EFO:0001187 TF ChIP-seq SMYD3 genetically modified (insertion) using CRISPR targeting H. sapiens SMYD3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SMYD3,encode,single,True,0.7420292496681213
+517,EFO:0001187 TF ChIP-seq SNAI1 genetically modified (insertion) using CRISPR targeting H. sapiens SNAI1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SNAI1,encode,single,True,0.8619522452354431
+518,EFO:0001187 TF ChIP-seq SNAPC2 genetically modified (insertion) using CRISPR targeting H. sapiens SNAPC2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SNAPC2,encode,single,True,0.7249414920806885
+519,EFO:0001187 TF ChIP-seq SNAPC4 genetically modified (insertion) using CRISPR targeting H. sapiens SNAPC4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SNAPC4,encode,single,True,0.7284868955612183
+520,EFO:0001187 TF ChIP-seq SOX13,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SOX13,encode,single,False,0.903328537940979
+521,EFO:0001187 TF ChIP-seq SOX13 genetically modified (insertion) using CRISPR targeting H. sapiens SOX13,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SOX13,encode,single,True,0.8848525881767273
+522,EFO:0001187 TF ChIP-seq SOX5 genetically modified (insertion) using CRISPR targeting H. sapiens SOX5,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SOX5,encode,single,True,0.8656461834907532
+523,EFO:0001187 TF ChIP-seq SOX6 genetically modified (insertion) using CRISPR targeting H. sapiens SOX6,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SOX6,encode,single,True,0.6767212152481079
+524,EFO:0001187 TF ChIP-seq SP1 genetically modified (insertion) using CRISPR targeting H. sapiens SP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SP1,encode,single,True,0.996976375579834
+525,EFO:0001187 TF ChIP-seq SP2 genetically modified (insertion) using CRISPR targeting H. sapiens SP2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SP2,encode,single,True,0.7717787623405457
+526,EFO:0001187 TF ChIP-seq SP4 genetically modified (insertion) using CRISPR targeting H. sapiens SP4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SP4,encode,single,True,0.743215024471283
+527,EFO:0001187 TF ChIP-seq SP5 genetically modified (insertion) using CRISPR targeting H. sapiens SP5,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SP5,encode,single,True,1.0091557502746582
+528,EFO:0001187 TF ChIP-seq SPEN genetically modified (insertion) using CRISPR targeting H. sapiens SPEN,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SPEN,encode,single,True,0.944501519203186
+529,EFO:0001187 TF ChIP-seq SRF,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SRF,encode,single,False,1.1052981615066528
+530,EFO:0001187 TF ChIP-seq SRF genetically modified (insertion) using CRISPR targeting H. sapiens SRF,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SRF,encode,single,True,0.7710830569267273
+531,EFO:0001187 TF ChIP-seq SRSF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SRSF1,encode,single,False,1.1889073848724365
+532,EFO:0001187 TF ChIP-seq SRY genetically modified (insertion) using CRISPR targeting H. sapiens SRY,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SRY,encode,single,True,0.8186574578285217
+533,EFO:0001187 TF ChIP-seq SSRP1 genetically modified (insertion) using CRISPR targeting H. sapiens SSRP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SSRP1,encode,single,True,0.8533490896224976
+534,EFO:0001187 TF ChIP-seq STAG1 genetically modified (insertion) using CRISPR targeting H. sapiens STAG1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,STAG1,encode,single,True,0.8101587891578674
+535,EFO:0001187 TF ChIP-seq STAT6 genetically modified (insertion) using CRISPR targeting H. sapiens STAT6,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,STAT6,encode,single,True,0.7716986536979675
+536,EFO:0001187 TF ChIP-seq SYNCRIP,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,SYNCRIP,encode,single,False,1.1821725368499756
+537,EFO:0001187 TF ChIP-seq TAF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TAF1,encode,single,False,1.1410554647445679
+538,EFO:0001187 TF ChIP-seq TAF1 genetically modified (insertion) using CRISPR targeting H. sapiens TAF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TAF1,encode,single,True,0.8850846290588379
+539,EFO:0001187 TF ChIP-seq TARDBP genetically modified (insertion) using CRISPR targeting H. sapiens TARDBP,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TARDBP,encode,single,True,0.7415699362754822
+540,EFO:0001187 TF ChIP-seq TBL1XR1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TBL1XR1,encode,single,False,0.9321562051773071
+541,EFO:0001187 TF ChIP-seq TBP,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TBP,encode,single,False,0.9855942726135254
+542,EFO:0001187 TF ChIP-seq TBX2 genetically modified (insertion) using CRISPR targeting H. sapiens TBX2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TBX2,encode,single,True,0.7747896909713745
+543,EFO:0001187 TF ChIP-seq TBX3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TBX3,encode,paired,False,0.7977409958839417
+544,EFO:0001187 TF ChIP-seq TCF12,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TCF12,encode,paired,False,0.8203737139701843
+545,EFO:0001187 TF ChIP-seq TCF12 genetically modified (insertion) using CRISPR targeting H. sapiens TCF12,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TCF12,encode,single,True,0.7893351912498474
+546,EFO:0001187 TF ChIP-seq TCF7,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TCF7,encode,single,False,0.8722495436668396
+547,EFO:0001187 TF ChIP-seq TCF7L2 genetically modified (insertion) using CRISPR targeting H. sapiens TCF7L2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TCF7L2,encode,single,True,0.7317715287208557
+548,EFO:0001187 TF ChIP-seq TEAD1 genetically modified (insertion) using CRISPR targeting H. sapiens TEAD1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TEAD1,encode,single,True,0.9257047772407532
+549,EFO:0001187 TF ChIP-seq TEAD4 genetically modified (insertion) using CRISPR targeting H. sapiens TEAD4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TEAD4,encode,single,True,1.0511606931686401
+550,EFO:0001187 TF ChIP-seq TFAP4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TFAP4,encode,single,False,0.875960648059845
+551,EFO:0001187 TF ChIP-seq TFAP4 genetically modified (insertion) using CRISPR targeting H. sapiens TFAP4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TFAP4,encode,single,True,0.8421273231506348
+552,EFO:0001187 TF ChIP-seq TFDP1 genetically modified (insertion) using CRISPR targeting H. sapiens TFDP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TFDP1,encode,single,True,0.9420638084411621
+553,EFO:0001187 TF ChIP-seq TFDP2 genetically modified (insertion) using CRISPR targeting H. sapiens TFDP2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TFDP2,encode,single,True,0.9153624176979065
+554,EFO:0001187 TF ChIP-seq TFE3 genetically modified (insertion) using CRISPR targeting H. sapiens TFE3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TFE3,encode,single,True,0.9042627215385437
+555,EFO:0001187 TF ChIP-seq TGIF2 genetically modified (insertion) using CRISPR targeting H. sapiens TGIF2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TGIF2,encode,single,True,0.8595854640007019
+556,EFO:0001187 TF ChIP-seq THAP11 genetically modified (insertion) using CRISPR targeting H. sapiens THAP11,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,THAP11,encode,single,True,0.9138163328170776
+557,EFO:0001187 TF ChIP-seq THAP4 genetically modified (insertion) using CRISPR targeting H. sapiens THAP4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,THAP4,encode,single,True,0.8851185441017151
+558,EFO:0001187 TF ChIP-seq THAP7 genetically modified (insertion) using CRISPR targeting H. sapiens THAP7,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,THAP7,encode,single,True,0.7786096930503845
+559,EFO:0001187 TF ChIP-seq THAP9 genetically modified (insertion) using CRISPR targeting H. sapiens THAP9,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,THAP9,encode,single,True,0.959831953048706
+560,EFO:0001187 TF ChIP-seq THRA genetically modified (insertion) using CRISPR targeting H. sapiens THRA,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,THRA,encode,single,True,0.9196423888206482
+561,EFO:0001187 TF ChIP-seq THRB genetically modified (insertion) using CRISPR targeting H. sapiens THRB,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,THRB,encode,single,True,0.89207524061203
+562,EFO:0001187 TF ChIP-seq TIGD6 genetically modified (insertion) using CRISPR targeting H. sapiens TIGD6,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TIGD6,encode,single,True,1.0031518936157227
+563,EFO:0001187 TF ChIP-seq TMF1 genetically modified (insertion) using CRISPR targeting H. sapiens TMF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TMF1,encode,single,True,1.0196382999420166
+564,EFO:0001187 TF ChIP-seq TOPORS genetically modified (insertion) using CRISPR targeting H. sapiens TOPORS,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TOPORS,encode,single,True,1.007036566734314
+565,EFO:0001187 TF ChIP-seq TSC22D2 genetically modified (insertion) using CRISPR targeting H. sapiens TSC22D2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,TSC22D2,encode,single,True,0.8827473521232605
+566,EFO:0001187 TF ChIP-seq U2AF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,U2AF1,encode,single,False,1.0612825155258179
+567,EFO:0001187 TF ChIP-seq UBTF genetically modified (insertion) using CRISPR targeting H. sapiens UBTF,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,UBTF,encode,single,True,0.8433441519737244
+568,EFO:0001187 TF ChIP-seq USF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,USF1,encode,single,False,1.098744511604309
+569,EFO:0001187 TF ChIP-seq USF1 genetically modified (insertion) using CRISPR targeting H. sapiens USF1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,USF1,encode,single,True,0.900845468044281
+570,EFO:0001187 TF ChIP-seq USF2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,USF2,encode,single,False,0.9207738637924194
+571,EFO:0001187 TF ChIP-seq USF2 genetically modified (insertion) using CRISPR targeting H. sapiens USF2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,USF2,encode,single,True,0.7270066738128662
+572,EFO:0001187 TF ChIP-seq WIZ genetically modified (insertion) using CRISPR targeting H. sapiens WIZ,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,WIZ,encode,single,True,0.8840749263763428
+573,EFO:0001187 TF ChIP-seq XRCC5,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,XRCC5,encode,single,False,1.0517430305480957
+574,EFO:0001187 TF ChIP-seq YEATS2 genetically modified (insertion) using CRISPR targeting H. sapiens YEATS2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,YEATS2,encode,single,True,0.9096387028694153
+575,EFO:0001187 TF ChIP-seq YEATS4 genetically modified (insertion) using CRISPR targeting H. sapiens YEATS4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,YEATS4,encode,single,True,0.8054701685905457
+576,EFO:0001187 TF ChIP-seq ZBED4 genetically modified (insertion) using CRISPR targeting H. sapiens ZBED4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBED4,encode,single,True,0.8998281359672546
+577,EFO:0001187 TF ChIP-seq ZBTB10 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB10,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB10,encode,single,True,0.9627751708030701
+578,EFO:0001187 TF ChIP-seq ZBTB14 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB14,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB14,encode,single,True,0.8031800389289856
+579,EFO:0001187 TF ChIP-seq ZBTB2 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB2,encode,single,True,0.9911438822746277
+580,EFO:0001187 TF ChIP-seq ZBTB20 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB20,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB20,encode,single,True,0.8909486532211304
+581,EFO:0001187 TF ChIP-seq ZBTB21 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB21,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB21,encode,single,True,0.928541898727417
+582,EFO:0001187 TF ChIP-seq ZBTB25 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB25,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB25,encode,single,True,0.9135708212852478
+583,EFO:0001187 TF ChIP-seq ZBTB26 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB26,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB26,encode,single,True,1.0108758211135864
+584,EFO:0001187 TF ChIP-seq ZBTB3 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB3,encode,single,True,1.0485961437225342
+585,EFO:0001187 TF ChIP-seq ZBTB33 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB33,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB33,encode,single,True,1.1343882083892822
+586,EFO:0001187 TF ChIP-seq ZBTB34 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB34,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB34,encode,single,True,0.7640775442123413
+587,EFO:0001187 TF ChIP-seq ZBTB37 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB37,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB37,encode,single,True,0.8237205147743225
+588,EFO:0001187 TF ChIP-seq ZBTB38 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB38,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB38,encode,single,True,1.0577255487442017
+589,EFO:0001187 TF ChIP-seq ZBTB39 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB39,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB39,encode,single,True,0.8480784296989441
+590,EFO:0001187 TF ChIP-seq ZBTB4 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB4,encode,single,True,0.9013466238975525
+591,EFO:0001187 TF ChIP-seq ZBTB40,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB40,encode,paired,False,0.8051753044128418
+592,EFO:0001187 TF ChIP-seq ZBTB40 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB40,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB40,encode,single,True,0.778750479221344
+593,EFO:0001187 TF ChIP-seq ZBTB42 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB42,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB42,encode,single,True,0.8204653263092041
+594,EFO:0001187 TF ChIP-seq ZBTB43 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB43,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB43,encode,single,True,0.8609235882759094
+595,EFO:0001187 TF ChIP-seq ZBTB7A genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB7A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB7A,encode,single,True,0.7705633640289307
+596,EFO:0001187 TF ChIP-seq ZBTB7B genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB7B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZBTB7B,encode,single,True,0.9123576879501343
+597,EFO:0001187 TF ChIP-seq ZC3H13 genetically modified (insertion) using CRISPR targeting H. sapiens ZC3H13,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZC3H13,encode,single,True,0.8297136425971985
+598,EFO:0001187 TF ChIP-seq ZC3H4 genetically modified (insertion) using CRISPR targeting H. sapiens ZC3H4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZC3H4,encode,single,True,1.0672674179077148
+599,EFO:0001187 TF ChIP-seq ZC3H8 genetically modified (insertion) using CRISPR targeting H. sapiens ZC3H8,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZC3H8,encode,single,True,0.8621376156806946
+600,EFO:0001187 TF ChIP-seq ZFHX3 genetically modified (insertion) using CRISPR targeting H. sapiens ZFHX3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZFHX3,encode,single,True,0.8129685521125793
+601,EFO:0001187 TF ChIP-seq ZFP1 genetically modified (insertion) using CRISPR targeting H. sapiens ZFP1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZFP1,encode,single,True,1.185996651649475
+602,EFO:0001187 TF ChIP-seq ZFP36L1 genetically modified (insertion) using CRISPR targeting H. sapiens ZFP36L1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZFP36L1,encode,single,True,0.7804683446884155
+603,EFO:0001187 TF ChIP-seq ZFP37 genetically modified (insertion) using CRISPR targeting H. sapiens ZFP37,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZFP37,encode,single,True,0.973634660243988
+604,EFO:0001187 TF ChIP-seq ZFP64 genetically modified (insertion) using CRISPR targeting H. sapiens ZFP64,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZFP64,encode,single,True,0.9026479125022888
+605,EFO:0001187 TF ChIP-seq ZFP82 genetically modified (insertion) using CRISPR targeting H. sapiens ZFP82,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZFP82,encode,single,True,0.8867844343185425
+606,EFO:0001187 TF ChIP-seq ZFP90 genetically modified (insertion) using CRISPR targeting H. sapiens ZFP90,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZFP90,encode,single,True,0.7457435727119446
+607,EFO:0001187 TF ChIP-seq ZFP91 genetically modified (insertion) using CRISPR targeting H. sapiens ZFP91,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZFP91,encode,single,True,0.6807087063789368
+608,EFO:0001187 TF ChIP-seq ZFX genetically modified (insertion) using CRISPR targeting H. sapiens ZFX,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZFX,encode,single,True,1.0690839290618896
+609,EFO:0001187 TF ChIP-seq ZFY genetically modified (insertion) using CRISPR targeting H. sapiens ZFY,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZFY,encode,single,True,0.7878023982048035
+610,EFO:0001187 TF ChIP-seq ZGPAT genetically modified (insertion) using CRISPR targeting H. sapiens ZGPAT,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZGPAT,encode,single,True,0.788743793964386
+611,EFO:0001187 TF ChIP-seq ZHX1 genetically modified (insertion) using CRISPR targeting H. sapiens ZHX1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZHX1,encode,single,True,0.9614713788032532
+612,EFO:0001187 TF ChIP-seq ZHX2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZHX2,encode,single,False,0.9897311925888062
+613,EFO:0001187 TF ChIP-seq ZIK1 genetically modified (insertion) using CRISPR targeting H. sapiens ZIK1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZIK1,encode,single,True,1.105907917022705
+614,EFO:0001187 TF ChIP-seq ZKSCAN1,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZKSCAN1,encode,single,False,0.874832808971405
+615,EFO:0001187 TF ChIP-seq ZKSCAN8 genetically modified (insertion) using CRISPR targeting H. sapiens ZKSCAN8,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZKSCAN8,encode,single,True,0.9579378962516785
+616,EFO:0001187 TF ChIP-seq ZMAT3 genetically modified (insertion) using CRISPR targeting H. sapiens ZMAT3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZMAT3,encode,single,True,0.8773549199104309
+617,EFO:0001187 TF ChIP-seq ZMYM2 genetically modified (insertion) using CRISPR targeting H. sapiens ZMYM2,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZMYM2,encode,single,True,0.7612022161483765
+618,EFO:0001187 TF ChIP-seq ZMYM3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZMYM3,encode,single,False,0.906743586063385
+619,EFO:0001187 TF ChIP-seq ZMYM3 genetically modified (insertion) using CRISPR targeting H. sapiens ZMYM3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZMYM3,encode,single,True,0.8465487957000732
+620,EFO:0001187 TF ChIP-seq ZMYM4 genetically modified (insertion) using CRISPR targeting H. sapiens ZMYM4,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZMYM4,encode,single,True,0.742588460445404
+621,EFO:0001187 TF ChIP-seq ZNF12 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF12,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF12,encode,single,True,0.9340063333511353
+622,EFO:0001187 TF ChIP-seq ZNF121 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF121,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF121,encode,single,True,0.7899302840232849
+623,EFO:0001187 TF ChIP-seq ZNF124 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF124,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF124,encode,single,True,0.949632465839386
+624,EFO:0001187 TF ChIP-seq ZNF136 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF136,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF136,encode,single,True,0.879608690738678
+625,EFO:0001187 TF ChIP-seq ZNF138 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF138,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF138,encode,single,True,1.0155376195907593
+626,EFO:0001187 TF ChIP-seq ZNF142 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF142,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF142,encode,single,True,0.8555451035499573
+627,EFO:0001187 TF ChIP-seq ZNF143 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF143,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF143,encode,single,True,0.9248825907707214
+628,EFO:0001187 TF ChIP-seq ZNF146 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF146,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF146,encode,single,True,0.7852110862731934
+629,EFO:0001187 TF ChIP-seq ZNF160 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF160,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF160,encode,single,True,0.9649025201797485
+630,EFO:0001187 TF ChIP-seq ZNF181 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF181,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF181,encode,single,True,0.799887478351593
+631,EFO:0001187 TF ChIP-seq ZNF205 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF205,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF205,encode,single,True,0.8694632649421692
+632,EFO:0001187 TF ChIP-seq ZNF217 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF217,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF217,encode,single,True,0.9097462296485901
+633,EFO:0001187 TF ChIP-seq ZNF219 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF219,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF219,encode,single,True,0.8608423471450806
+634,EFO:0001187 TF ChIP-seq ZNF221 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF221,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF221,encode,single,True,0.7229928374290466
+635,EFO:0001187 TF ChIP-seq ZNF224 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF224,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF224,encode,single,True,0.8246070742607117
+636,EFO:0001187 TF ChIP-seq ZNF225 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF225,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF225,encode,single,True,1.0150550603866577
+637,EFO:0001187 TF ChIP-seq ZNF230 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF230,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF230,encode,single,True,0.7837003469467163
+638,EFO:0001187 TF ChIP-seq ZNF232 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF232,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF232,encode,single,True,0.8447632193565369
+639,EFO:0001187 TF ChIP-seq ZNF235 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF235,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF235,encode,single,True,0.9267266392707825
+640,EFO:0001187 TF ChIP-seq ZNF24,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF24,encode,paired,False,0.8201494216918945
+641,EFO:0001187 TF ChIP-seq ZNF263 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF263,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF263,encode,single,True,0.8296906352043152
+642,EFO:0001187 TF ChIP-seq ZNF264 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF264,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF264,encode,single,True,0.8598358035087585
+643,EFO:0001187 TF ChIP-seq ZNF274 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF274,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF274,encode,single,True,0.8498208522796631
+644,EFO:0001187 TF ChIP-seq ZNF275 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF275,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF275,encode,single,True,0.807542085647583
+645,EFO:0001187 TF ChIP-seq ZNF276 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF276,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF276,encode,single,True,1.028782606124878
+646,EFO:0001187 TF ChIP-seq ZNF280B genetically modified (insertion) using CRISPR targeting H. sapiens ZNF280B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF280B,encode,single,True,1.1530828475952148
+647,EFO:0001187 TF ChIP-seq ZNF280D genetically modified (insertion) using CRISPR targeting H. sapiens ZNF280D,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF280D,encode,single,True,0.7840917110443115
+648,EFO:0001187 TF ChIP-seq ZNF281 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF281,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF281,encode,single,True,0.9583336710929871
+649,EFO:0001187 TF ChIP-seq ZNF292 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF292,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF292,encode,single,True,0.8771628141403198
+650,EFO:0001187 TF ChIP-seq ZNF3 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF3,encode,single,True,1.0385068655014038
+651,EFO:0001187 TF ChIP-seq ZNF317 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF317,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF317,encode,single,True,0.763652503490448
+652,EFO:0001187 TF ChIP-seq ZNF318 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF318,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF318,encode,single,True,0.9382956027984619
+653,EFO:0001187 TF ChIP-seq ZNF329 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF329,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF329,encode,single,True,1.1038029193878174
+654,EFO:0001187 TF ChIP-seq ZNF331 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF331,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF331,encode,single,True,0.9150904417037964
+655,EFO:0001187 TF ChIP-seq ZNF333 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF333,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF333,encode,single,True,0.8572804927825928
+656,EFO:0001187 TF ChIP-seq ZNF335 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF335,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF335,encode,single,True,0.820759117603302
+657,EFO:0001187 TF ChIP-seq ZNF337 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF337,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF337,encode,single,True,1.0766539573669434
+658,EFO:0001187 TF ChIP-seq ZNF33B genetically modified (insertion) using CRISPR targeting H. sapiens ZNF33B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF33B,encode,single,True,0.8953555226325989
+659,EFO:0001187 TF ChIP-seq ZNF34 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF34,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF34,encode,single,True,1.0015339851379395
+660,EFO:0001187 TF ChIP-seq ZNF343 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF343,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF343,encode,single,True,0.9161702394485474
+661,EFO:0001187 TF ChIP-seq ZNF350 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF350,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF350,encode,single,True,0.9653250575065613
+662,EFO:0001187 TF ChIP-seq ZNF362 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF362,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF362,encode,single,True,0.8606744408607483
+663,EFO:0001187 TF ChIP-seq ZNF384,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF384,encode,single,False,0.9158121943473816
+664,EFO:0001187 TF ChIP-seq ZNF414 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF414,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF414,encode,single,True,0.8759205341339111
+665,EFO:0001187 TF ChIP-seq ZNF430 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF430,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF430,encode,single,True,0.8671715259552002
+666,EFO:0001187 TF ChIP-seq ZNF431 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF431,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF431,encode,single,True,0.8787710666656494
+667,EFO:0001187 TF ChIP-seq ZNF44 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF44,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF44,encode,single,True,0.8102565407752991
+668,EFO:0001187 TF ChIP-seq ZNF441 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF441,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF441,encode,single,True,0.9884299039840698
+669,EFO:0001187 TF ChIP-seq ZNF446 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF446,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF446,encode,single,True,0.8728633522987366
+670,EFO:0001187 TF ChIP-seq ZNF451 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF451,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF451,encode,single,True,1.096070408821106
+671,EFO:0001187 TF ChIP-seq ZNF460 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF460,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF460,encode,single,True,0.781056821346283
+672,EFO:0001187 TF ChIP-seq ZNF48 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF48,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF48,encode,single,True,0.9594341516494751
+673,EFO:0001187 TF ChIP-seq ZNF483 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF483,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF483,encode,single,True,0.8331242799758911
+674,EFO:0001187 TF ChIP-seq ZNF485 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF485,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF485,encode,single,True,0.935736894607544
+675,EFO:0001187 TF ChIP-seq ZNF501 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF501,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF501,encode,single,True,0.7537727355957031
+676,EFO:0001187 TF ChIP-seq ZNF503 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF503,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF503,encode,single,True,0.7644141316413879
+677,EFO:0001187 TF ChIP-seq ZNF510 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF510,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF510,encode,single,True,0.8637658953666687
+678,EFO:0001187 TF ChIP-seq ZNF511 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF511,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF511,encode,single,True,0.9776198863983154
+679,EFO:0001187 TF ChIP-seq ZNF512B genetically modified (insertion) using CRISPR targeting H. sapiens ZNF512B,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF512B,encode,single,True,0.89083331823349
+680,EFO:0001187 TF ChIP-seq ZNF526 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF526,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF526,encode,single,True,0.9584910273551941
+681,EFO:0001187 TF ChIP-seq ZNF527 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF527,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF527,encode,single,True,0.9415733814239502
+682,EFO:0001187 TF ChIP-seq ZNF543 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF543,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF543,encode,single,True,0.9693794250488281
+683,EFO:0001187 TF ChIP-seq ZNF546 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF546,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF546,encode,single,True,1.0514689683914185
+684,EFO:0001187 TF ChIP-seq ZNF547 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF547,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF547,encode,single,True,0.758364737033844
+685,EFO:0001187 TF ChIP-seq ZNF548 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF548,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF548,encode,single,True,0.8975698351860046
+686,EFO:0001187 TF ChIP-seq ZNF552 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF552,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF552,encode,single,True,0.7778361439704895
+687,EFO:0001187 TF ChIP-seq ZNF556 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF556,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF556,encode,single,True,0.8569695353507996
+688,EFO:0001187 TF ChIP-seq ZNF558 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF558,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF558,encode,single,True,0.8291117548942566
+689,EFO:0001187 TF ChIP-seq ZNF563 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF563,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF563,encode,single,True,0.8324781656265259
+690,EFO:0001187 TF ChIP-seq ZNF564 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF564,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF564,encode,single,True,0.9267677664756775
+691,EFO:0001187 TF ChIP-seq ZNF567 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF567,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF567,encode,single,True,0.8077789545059204
+692,EFO:0001187 TF ChIP-seq ZNF572 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF572,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF572,encode,single,True,0.8705514073371887
+693,EFO:0001187 TF ChIP-seq ZNF574 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF574,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF574,encode,single,True,0.996279239654541
+694,EFO:0001187 TF ChIP-seq ZNF580 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF580,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF580,encode,single,True,1.0383819341659546
+695,EFO:0001187 TF ChIP-seq ZNF589 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF589,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF589,encode,single,True,0.8583669662475586
+696,EFO:0001187 TF ChIP-seq ZNF598 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF598,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF598,encode,single,True,0.7913841605186462
+697,EFO:0001187 TF ChIP-seq ZNF605 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF605,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF605,encode,single,True,0.7808525562286377
+698,EFO:0001187 TF ChIP-seq ZNF607 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF607,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF607,encode,single,True,0.8327470421791077
+699,EFO:0001187 TF ChIP-seq ZNF608 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF608,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF608,encode,single,True,0.8159154057502747
+700,EFO:0001187 TF ChIP-seq ZNF609 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF609,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF609,encode,single,True,0.7777565121650696
+701,EFO:0001187 TF ChIP-seq ZNF614 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF614,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF614,encode,single,True,0.8970245718955994
+702,EFO:0001187 TF ChIP-seq ZNF616 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF616,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF616,encode,single,True,1.0731415748596191
+703,EFO:0001187 TF ChIP-seq ZNF619 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF619,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF619,encode,single,True,0.9901679754257202
+704,EFO:0001187 TF ChIP-seq ZNF629 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF629,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF629,encode,single,True,0.750723659992218
+705,EFO:0001187 TF ChIP-seq ZNF639 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF639,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF639,encode,single,True,0.9641852378845215
+706,EFO:0001187 TF ChIP-seq ZNF644 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF644,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF644,encode,single,True,1.0437841415405273
+707,EFO:0001187 TF ChIP-seq ZNF646 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF646,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF646,encode,single,True,0.7998000979423523
+708,EFO:0001187 TF ChIP-seq ZNF652 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF652,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF652,encode,single,True,0.9731547832489014
+709,EFO:0001187 TF ChIP-seq ZNF670 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF670,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF670,encode,single,True,0.7348530292510986
+710,EFO:0001187 TF ChIP-seq ZNF687 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF687,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF687,encode,single,True,1.132210612297058
+711,EFO:0001187 TF ChIP-seq ZNF691 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF691,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF691,encode,single,True,1.0566035509109497
+712,EFO:0001187 TF ChIP-seq ZNF697 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF697,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF697,encode,single,True,0.9023610353469849
+713,EFO:0001187 TF ChIP-seq ZNF703 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF703,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF703,encode,single,True,0.776582658290863
+714,EFO:0001187 TF ChIP-seq ZNF704 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF704,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF704,encode,single,True,0.8020601868629456
+715,EFO:0001187 TF ChIP-seq ZNF709 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF709,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF709,encode,single,True,0.8549057841300964
+716,EFO:0001187 TF ChIP-seq ZNF710 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF710,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF710,encode,single,True,0.8556821346282959
+717,EFO:0001187 TF ChIP-seq ZNF724P genetically modified (insertion) using CRISPR targeting H. sapiens ZNF724,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF724P,encode,single,True,0.8727745413780212
+718,EFO:0001187 TF ChIP-seq ZNF740 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF740,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF740,encode,single,True,0.9278630614280701
+719,EFO:0001187 TF ChIP-seq ZNF746 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF746,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF746,encode,single,True,0.7928082942962646
+720,EFO:0001187 TF ChIP-seq ZNF747 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF747,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF747,encode,single,True,0.8465496897697449
+721,EFO:0001187 TF ChIP-seq ZNF749 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF749,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF749,encode,single,True,0.9314607381820679
+722,EFO:0001187 TF ChIP-seq ZNF761 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF761,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF761,encode,single,True,1.0018751621246338
+723,EFO:0001187 TF ChIP-seq ZNF766 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF766,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF766,encode,single,True,0.8307656049728394
+724,EFO:0001187 TF ChIP-seq ZNF768 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF768,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF768,encode,single,True,1.005638837814331
+725,EFO:0001187 TF ChIP-seq ZNF770 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF770,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF770,encode,single,True,0.7096234560012817
+726,EFO:0001187 TF ChIP-seq ZNF772 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF772,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF772,encode,single,True,0.8330786824226379
+727,EFO:0001187 TF ChIP-seq ZNF776 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF776,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF776,encode,single,True,0.8303529620170593
+728,EFO:0001187 TF ChIP-seq ZNF777 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF777,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF777,encode,single,True,0.8118537664413452
+729,EFO:0001187 TF ChIP-seq ZNF780A genetically modified (insertion) using CRISPR targeting H. sapiens ZNF780A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF780A,encode,single,True,0.8805251121520996
+730,EFO:0001187 TF ChIP-seq ZNF782 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF782,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF782,encode,single,True,0.8793777823448181
+731,EFO:0001187 TF ChIP-seq ZNF784 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF784,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF784,encode,single,True,0.9371065497398376
+732,EFO:0001187 TF ChIP-seq ZNF786 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF786,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF786,encode,single,True,0.8060355186462402
+733,EFO:0001187 TF ChIP-seq ZNF788 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF788P,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF788,encode,single,True,0.9144960641860962
+734,EFO:0001187 TF ChIP-seq ZNF790 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF790,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF790,encode,single,True,0.9407778382301331
+735,EFO:0001187 TF ChIP-seq ZNF792 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF792,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF792,encode,single,True,0.9787392616271973
+736,EFO:0001187 TF ChIP-seq ZNF800 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF800,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF800,encode,single,True,0.8069673776626587
+737,EFO:0001187 TF ChIP-seq ZNF816 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF816,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF816,encode,single,True,0.7978860139846802
+738,EFO:0001187 TF ChIP-seq ZNF827 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF827,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF827,encode,single,True,0.8446609973907471
+739,EFO:0001187 TF ChIP-seq ZNF83 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF83,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF83,encode,single,True,0.9917730093002319
+740,EFO:0001187 TF ChIP-seq ZNF839 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF839,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF839,encode,single,True,0.9501646757125854
+741,EFO:0001187 TF ChIP-seq ZNF865 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF865,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF865,encode,single,True,0.8291120529174805
+742,EFO:0001187 TF ChIP-seq ZNF878 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF878,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF878,encode,single,True,0.7349171042442322
+743,EFO:0001187 TF ChIP-seq ZNF879 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF879,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF879,encode,single,True,0.9142216444015503
+744,EFO:0001187 TF ChIP-seq ZNF891 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF891,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZNF891,encode,single,True,0.9974570274353027
+745,EFO:0001187 TF ChIP-seq ZSCAN20 genetically modified (insertion) using CRISPR targeting H. sapiens ZSCAN20,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZSCAN20,encode,single,True,0.9458503723144531
+746,EFO:0001187 TF ChIP-seq ZSCAN21 genetically modified (insertion) using CRISPR targeting H. sapiens ZSCAN21,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZSCAN21,encode,single,True,0.8776640892028809
+747,EFO:0001187 TF ChIP-seq ZSCAN22 genetically modified (insertion) using CRISPR targeting H. sapiens ZSCAN22,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZSCAN22,encode,single,True,1.0058757066726685
+748,EFO:0001187 TF ChIP-seq ZSCAN25 genetically modified (insertion) using CRISPR targeting H. sapiens ZSCAN25,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZSCAN25,encode,single,True,0.8357770442962646
+749,EFO:0001187 TF ChIP-seq ZSCAN29 genetically modified (insertion) using CRISPR targeting H. sapiens ZSCAN29,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZSCAN29,encode,single,True,0.9239325523376465
+750,EFO:0001187 TF ChIP-seq ZSCAN31 genetically modified (insertion) using CRISPR targeting H. sapiens ZSCAN31,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZSCAN31,encode,single,True,0.8395699262619019
+751,EFO:0001187 TF ChIP-seq ZSCAN5A genetically modified (insertion) using CRISPR targeting H. sapiens ZSCAN5A,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZSCAN5A,encode,single,True,0.7614693641662598
+752,EFO:0001187 TF ChIP-seq ZSCAN9 genetically modified (insertion) using CRISPR targeting H. sapiens ZSCAN9,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZSCAN9,encode,single,True,0.9975289106369019
+753,EFO:0001187 TF ChIP-seq ZXDC genetically modified (insertion) using CRISPR targeting H. sapiens ZXDC,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZXDC,encode,single,True,0.7688897252082825
+754,EFO:0001187 TF ChIP-seq ZZZ3 genetically modified (insertion) using CRISPR targeting H. sapiens ZZZ3,.,TF ChIP-seq,EFO:0001187,HepG2,cell_line,child,ZZZ3,encode,single,True,0.889116108417511
+841,EFO:0002067 TF ChIP-seq ADNP stably expressing C-terminal eGFP-tagged ADNP,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ADNP,encode,single,True,0.6634426712989807
+842,EFO:0002067 TF ChIP-seq AFF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,AFF1,encode,paired,False,0.6918033361434937
+843,EFO:0002067 TF ChIP-seq AFF4 genetically modified (insertion) using CRISPR targeting H. sapiens AFF4,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,AFF4,encode,single,True,0.8278899192810059
+844,EFO:0002067 TF ChIP-seq AGO1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,AGO1,encode,single,False,1.2430368661880493
+845,EFO:0002067 TF ChIP-seq ARID1B,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ARID1B,encode,paired,False,0.6704846620559692
+846,EFO:0002067 TF ChIP-seq ARID3A,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ARID3A,encode,single,False,1.01883864402771
+847,EFO:0002067 TF ChIP-seq ARID4B genetically modified (insertion) using CRISPR targeting H. sapiens ARID4B,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ARID4B,encode,single,True,0.7715880870819092
+848,EFO:0002067 TF ChIP-seq ARNT,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ARNT,encode,paired,False,0.7356583476066589
+849,EFO:0002067 TF ChIP-seq ASH1L,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ASH1L,encode,paired,False,0.7389912605285645
+850,EFO:0002067 TF ChIP-seq ATF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ATF1,encode,single,False,0.932928204536438
+851,EFO:0002067 TF ChIP-seq ATF1 genetically modified (insertion) using CRISPR targeting H. sapiens ATF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ATF1,encode,single,True,0.8346529006958008
+852,EFO:0002067 TF ChIP-seq ATF1 stably expressing C-terminal eGFP-tagged ATF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ATF1,encode,paired,True,0.717806339263916
+853,EFO:0002067 TF ChIP-seq ATF2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ATF2,encode,paired,False,0.8051930665969849
+854,EFO:0002067 TF ChIP-seq ATF3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ATF3,encode,paired,False,0.6938161849975586
+855,EFO:0002067 TF ChIP-seq ATF3 genetically modified (insertion) using CRISPR targeting H. sapiens ATF3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ATF3,encode,single,True,0.7645806670188904
+856,EFO:0002067 TF ChIP-seq ATF3 stably expressing C-terminal eGFP-tagged ATF3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ATF3,encode,paired,True,0.6668583154678345
+857,EFO:0002067 TF ChIP-seq ATF4,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ATF4,encode,paired,False,0.7492426037788391
+858,EFO:0002067 TF ChIP-seq ATF4 genetically modified (insertion) using CRISPR targeting H. sapiens ATF4,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ATF4,encode,paired,True,0.7662009596824646
+859,EFO:0002067 TF ChIP-seq ATF7,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ATF7,encode,paired,False,0.7061840891838074
+860,EFO:0002067 TF ChIP-seq BACH1 stably expressing N-terminal eGFP-tagged BACH1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,BACH1,encode,single,True,0.7325031757354736
+861,EFO:0002067 TF ChIP-seq BCLAF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,BCLAF1,encode,single,False,1.0183888673782349
+862,EFO:0002067 TF ChIP-seq BCOR,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,BCOR,encode,paired,False,0.7481292486190796
+863,EFO:0002067 TF ChIP-seq BHLHE40,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,BHLHE40,encode,single,False,0.8574661612510681
+864,EFO:0002067 TF ChIP-seq BRD4,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,BRD4,encode,single,False,0.7786976099014282
+865,EFO:0002067 TF ChIP-seq BRD9,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,BRD9,encode,paired,False,0.7714842557907104
+866,EFO:0002067 TF ChIP-seq BRF2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,BRF2,encode,single,False,1.5193694829940796
+867,EFO:0002067 TF ChIP-seq C11orf30,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,C11orf30,encode,paired,False,0.6974469423294067
+868,EFO:0002067 TF ChIP-seq CBFA2T2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CBFA2T2,encode,paired,False,0.7172864675521851
+869,EFO:0002067 TF ChIP-seq CBFA2T3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CBFA2T3,encode,paired,False,0.6633472442626953
+870,EFO:0002067 TF ChIP-seq CBFB genetically modified (insertion) using CRISPR targeting H. sapiens CBFB,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CBFB,encode,single,True,0.8151785731315613
+871,EFO:0002067 TF ChIP-seq CBX1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CBX1,encode,single,False,1.170633316040039
+872,EFO:0002067 TF ChIP-seq CBX3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CBX3,encode,single,False,0.8604418635368347
+873,EFO:0002067 TF ChIP-seq CC2D1A,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CC2D1A,encode,paired,False,0.7487345933914185
+874,EFO:0002067 TF ChIP-seq CEBPB,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CEBPB,encode,single,False,0.9962054491043091
+875,EFO:0002067 TF ChIP-seq CEBPB stably expressing C-terminal eGFP-tagged CEBPB,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CEBPB,encode,paired,True,0.7347829937934875
+876,EFO:0002067 TF ChIP-seq CEBPG genetically modified (insertion) using CRISPR targeting H. sapiens CEBPG,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CEBPG,encode,single,True,0.7904068231582642
+877,EFO:0002067 TF ChIP-seq CEBPG stably expressing C-terminal eGFP-tagged CEBPG,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CEBPG,encode,paired,True,0.7784750461578369
+878,EFO:0002067 TF ChIP-seq CHAMP1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CHAMP1,encode,paired,False,0.6980448961257935
+879,EFO:0002067 TF ChIP-seq CHD1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CHD1,encode,single,False,1.0253654718399048
+880,EFO:0002067 TF ChIP-seq CHD2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CHD2,encode,single,False,0.9787920713424683
+881,EFO:0002067 TF ChIP-seq COPS2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,COPS2,encode,paired,False,0.7520030736923218
+882,EFO:0002067 TF ChIP-seq CREB1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CREB1,encode,single,False,0.8838227987289429
+883,EFO:0002067 TF ChIP-seq CREB1 genetically modified (insertion) using CRISPR targeting H. sapiens CREB1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CREB1,encode,single,True,0.7677785158157349
+884,EFO:0002067 TF ChIP-seq CREB3 stably expressing C-terminal eGFP-tagged CREB3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CREB3,encode,paired,True,0.7995487451553345
+885,EFO:0002067 TF ChIP-seq CREB3L1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CREB3L1,encode,paired,False,0.7718307971954346
+886,EFO:0002067 TF ChIP-seq CREM,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CREM,encode,single,False,0.9987030625343323
+887,EFO:0002067 TF ChIP-seq CTBP1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CTBP1,encode,paired,False,0.7195405960083008
+888,EFO:0002067 TF ChIP-seq CTCF,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CTCF,encode,single,False,0.9440202116966248
+889,EFO:0002067 TF ChIP-seq CUX1 genetically modified (insertion) using CRISPR targeting H. sapiens CUX1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CUX1,encode,single,True,0.7541698813438416
+890,EFO:0002067 TF ChIP-seq CXXC5 genetically modified (insertion) using CRISPR targeting H. sapiens CXXC5,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,CXXC5,encode,paired,True,0.7240854501724243
+891,EFO:0002067 TF ChIP-seq DACH1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,DACH1,encode,paired,False,0.7435398697853088
+892,EFO:0002067 TF ChIP-seq DDX20,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,DDX20,encode,paired,False,0.7894079685211182
+893,EFO:0002067 TF ChIP-seq DEAF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,DEAF1,encode,single,False,0.9108900427818298
+894,EFO:0002067 TF ChIP-seq DEAF1 genetically modified (insertion) using CRISPR targeting H. sapiens DEAF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,DEAF1,encode,paired,True,0.7383613586425781
+895,EFO:0002067 TF ChIP-seq DIDO1 stably expressing C-terminal eGFP-tagged DIDO1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,DIDO1,encode,paired,True,0.8126928806304932
+896,EFO:0002067 TF ChIP-seq DMBX1 genetically modified (insertion) using CRISPR targeting H. sapiens DMBX1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,DMBX1,encode,paired,True,0.7401677966117859
+897,EFO:0002067 TF ChIP-seq DPF2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,DPF2,encode,paired,False,0.7370565533638
+898,EFO:0002067 TF ChIP-seq E2F1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,E2F1,encode,paired,False,0.7955290675163269
+899,EFO:0002067 TF ChIP-seq E2F1 genetically modified (insertion) using CRISPR targeting H. sapiens E2F1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,E2F1,encode,single,True,0.7711313366889954
+900,EFO:0002067 TF ChIP-seq E2F5 genetically modified (insertion) using CRISPR targeting H. sapiens E2F5,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,E2F5,encode,single,True,0.7133623957633972
+901,EFO:0002067 TF ChIP-seq E2F8,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,E2F8,encode,paired,False,0.7671574950218201
+902,EFO:0002067 TF ChIP-seq E4F1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,E4F1,encode,paired,False,0.6868494749069214
+903,EFO:0002067 TF ChIP-seq EGR1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,EGR1,encode,paired,False,0.702231228351593
+904,EFO:0002067 TF ChIP-seq EHMT2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,EHMT2,encode,paired,False,0.7712700963020325
+905,EFO:0002067 TF ChIP-seq ELF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ELF1,encode,paired,False,0.7661129236221313
+906,EFO:0002067 TF ChIP-seq ELF1 genetically modified (insertion) using CRISPR targeting H. sapiens ELF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ELF1,encode,single,True,0.748539388179779
+907,EFO:0002067 TF ChIP-seq ELF1 stably expressing C-terminal eGFP-tagged ELF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ELF1,encode,single,True,0.676923930644989
+908,EFO:0002067 TF ChIP-seq ELF4,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ELF4,encode,paired,False,0.8105013966560364
+909,EFO:0002067 TF ChIP-seq ELF4 genetically modified (insertion) using CRISPR targeting H. sapiens ELF4,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ELF4,encode,paired,True,0.73857182264328
+910,EFO:0002067 TF ChIP-seq EP300,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,EP300,encode,single,False,0.8454356789588928
+911,EFO:0002067 TF ChIP-seq EP400,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,EP400,encode,paired,False,0.6764782667160034
+912,EFO:0002067 TF ChIP-seq ESRRA,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ESRRA,encode,paired,False,0.7577141523361206
+913,EFO:0002067 TF ChIP-seq ETS1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ETS1,encode,single,False,1.0958163738250732
+914,EFO:0002067 TF ChIP-seq ETV1 stably expressing C-terminal eGFP-tagged ETV1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ETV1,encode,paired,True,0.7398883700370789
+915,EFO:0002067 TF ChIP-seq ETV5 genetically modified (insertion) using CRISPR targeting H. sapiens ETV5,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ETV5,encode,single,True,0.7966878414154053
+916,EFO:0002067 TF ChIP-seq ETV6,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ETV6,encode,single,False,0.9625654220581055
+917,EFO:0002067 TF ChIP-seq FOSL1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,FOSL1,encode,single,False,1.1641149520874023
+918,EFO:0002067 TF ChIP-seq FOSL1 stably expressing C-terminal eGFP-tagged FOSL1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,FOSL1,encode,single,True,0.6668928861618042
+919,EFO:0002067 TF ChIP-seq FOXA3 genetically modified (insertion) using CRISPR targeting H. sapiens FOXA3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,FOXA3,encode,paired,True,0.7465325593948364
+920,EFO:0002067 TF ChIP-seq FOXJ2 stably expressing C-terminal eGFP-tagged FOXJ2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,FOXJ2,encode,single,True,0.7091917395591736
+921,EFO:0002067 TF ChIP-seq FOXK2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,FOXK2,encode,paired,False,0.7183144092559814
+922,EFO:0002067 TF ChIP-seq FOXM1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,FOXM1,encode,paired,False,0.8042746782302856
+923,EFO:0002067 TF ChIP-seq FOXM1 genetically modified (insertion) using CRISPR targeting H. sapiens FOXM1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,FOXM1,encode,single,True,1.0309560298919678
+924,EFO:0002067 TF ChIP-seq FOXP1 genetically modified (insertion) using CRISPR targeting H. sapiens FOXP1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,FOXP1,encode,single,True,0.7975869178771973
+925,EFO:0002067 TF ChIP-seq GABPA stably expressing C-terminal eGFP-tagged GABPA,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GABPA,encode,single,True,0.6643872261047363
+926,EFO:0002067 TF ChIP-seq GABPB1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GABPB1,encode,paired,False,0.6490437388420105
+927,EFO:0002067 TF ChIP-seq GABPB1 genetically modified (insertion) using CRISPR targeting H. sapiens GABPB1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GABPB1,encode,single,True,0.7636831402778625
+928,EFO:0002067 TF ChIP-seq GATA1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GATA1,encode,single,False,1.0354952812194824
+929,EFO:0002067 TF ChIP-seq GATA2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GATA2,encode,single,False,0.9373100399971008
+930,EFO:0002067 TF ChIP-seq GATA2 genetically modified (insertion) using CRISPR targeting H. sapiens GATA2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GATA2,encode,single,True,0.7242790460586548
+931,EFO:0002067 TF ChIP-seq GATAD2A,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GATAD2A,encode,paired,False,0.7230340242385864
+932,EFO:0002067 TF ChIP-seq GATAD2B,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GATAD2B,encode,paired,False,0.7301141619682312
+933,EFO:0002067 TF ChIP-seq GMEB1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GMEB1,encode,paired,False,0.6824285984039307
+934,EFO:0002067 TF ChIP-seq GMEB1 genetically modified (insertion) using CRISPR targeting H. sapiens GMEB1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GMEB1,encode,paired,True,0.7540484070777893
+935,EFO:0002067 TF ChIP-seq GTF2E2 stably expressing C-terminal eGFP-tagged GTF2E2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GTF2E2,encode,single,True,0.6712646484375
+936,EFO:0002067 TF ChIP-seq GTF2F1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GTF2F1,encode,paired,False,0.7162723541259766
+937,EFO:0002067 TF ChIP-seq GTF2I genetically modified (insertion) using CRISPR targeting H. sapiens GTF2I,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,GTF2I,encode,paired,True,0.7511771321296692
+938,EFO:0002067 TF ChIP-seq HCFC1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,HCFC1,encode,single,False,0.9511324167251587
+939,EFO:0002067 TF ChIP-seq HDAC1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,HDAC1,encode,paired,False,0.7381196022033691
+940,EFO:0002067 TF ChIP-seq HDAC2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,HDAC2,encode,paired,False,0.7467041611671448
+941,EFO:0002067 TF ChIP-seq HDAC3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,HDAC3,encode,paired,False,0.7150280475616455
+942,EFO:0002067 TF ChIP-seq HDGF,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,HDGF,encode,paired,False,0.7410951852798462
+943,EFO:0002067 TF ChIP-seq HES1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,HES1,encode,paired,False,0.7935094833374023
+944,EFO:0002067 TF ChIP-seq HINFP stably expressing C-terminal eGFP-tagged HINFP,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,HINFP,encode,paired,True,0.763461172580719
+945,EFO:0002067 TF ChIP-seq HLTF,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,HLTF,encode,paired,False,0.7460907101631165
+946,EFO:0002067 TF ChIP-seq HMBOX1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,HMBOX1,encode,single,False,0.8168128132820129
+947,EFO:0002067 TF ChIP-seq HMG20A genetically modified (insertion) using CRISPR targeting H. sapiens HMG20A,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,HMG20A,encode,single,True,0.7397764325141907
+948,EFO:0002067 TF ChIP-seq HMGXB4 genetically modified (insertion) using CRISPR targeting H. sapiens HMGXB4,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,HMGXB4,encode,single,True,1.0159698724746704
+949,EFO:0002067 TF ChIP-seq HNRNPL,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,HNRNPL,encode,single,False,1.0656288862228394
+950,EFO:0002067 TF ChIP-seq ID3 stably expressing C-terminal eGFP-tagged ID3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ID3,encode,paired,True,0.730577290058136
+951,EFO:0002067 TF ChIP-seq IKZF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,IKZF1,encode,paired,False,0.72087162733078
+952,EFO:0002067 TF ChIP-seq IRF1 stably expressing C-terminal eGFP-tagged IRF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,IRF1,encode,paired,True,0.7621214389801025
+953,EFO:0002067 TF ChIP-seq IRF2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,IRF2,encode,single,False,0.8517116904258728
+954,EFO:0002067 TF ChIP-seq JUN,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,JUN,encode,single,False,1.085750699043274
+955,EFO:0002067 TF ChIP-seq JUND,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,JUND,encode,single,False,0.9986217021942139
+956,EFO:0002067 TF ChIP-seq JUND stably expressing JUND,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,JUND,encode,single,True,0.7568706274032593
+957,EFO:0002067 TF ChIP-seq KAT7 genetically modified (insertion) using CRISPR targeting H. sapiens KAT7,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,KAT7,encode,single,True,0.7973722219467163
+958,EFO:0002067 TF ChIP-seq KDM1A,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,KDM1A,encode,paired,False,0.6856185793876648
+959,EFO:0002067 TF ChIP-seq KDM4B,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,KDM4B,encode,single,False,1.1400146484375
+960,EFO:0002067 TF ChIP-seq KLF16,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,KLF16,encode,single,False,0.8529425263404846
+961,EFO:0002067 TF ChIP-seq L3MBTL2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,L3MBTL2,encode,paired,False,0.7028407454490662
+962,EFO:0002067 TF ChIP-seq LCOR genetically modified (insertion) using CRISPR targeting H. sapiens LCOR,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,LCOR,encode,single,True,0.8215567469596863
+963,EFO:0002067 TF ChIP-seq LEF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,LEF1,encode,paired,False,0.7407509088516235
+964,EFO:0002067 TF ChIP-seq MAFF,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MAFF,encode,single,False,0.9088340401649475
+965,EFO:0002067 TF ChIP-seq MAFG stably expressing C-terminal eGFP-tagged MAFG,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MAFG,encode,paired,True,0.7313457727432251
+966,EFO:0002067 TF ChIP-seq MAFK,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MAFK,encode,single,False,0.8063668012619019
+967,EFO:0002067 TF ChIP-seq MAX,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MAX,encode,single,False,1.3992334604263306
+968,EFO:0002067 TF ChIP-seq MAX genetically modified (insertion) using CRISPR targeting H. sapiens MAX,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MAX,encode,single,True,0.872469425201416
+969,EFO:0002067 TF ChIP-seq MAZ,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MAZ,encode,single,False,1.0348985195159912
+970,EFO:0002067 TF ChIP-seq MAZ genetically modified (insertion) using CRISPR targeting H. sapiens MAZ,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MAZ,encode,paired,True,0.735535204410553
+971,EFO:0002067 TF ChIP-seq MBD2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MBD2,encode,single,False,0.8956447839736938
+972,EFO:0002067 TF ChIP-seq MCM5,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MCM5,encode,paired,False,0.8113334774971008
+973,EFO:0002067 TF ChIP-seq MEF2A,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MEF2A,encode,single,False,0.9906611442565918
+974,EFO:0002067 TF ChIP-seq MEF2D stably expressing C-terminal eGFP-tagged MEF2D,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MEF2D,encode,paired,True,0.7657760381698608
+975,EFO:0002067 TF ChIP-seq MEIS2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MEIS2,encode,paired,False,0.7263625860214233
+976,EFO:0002067 TF ChIP-seq MGA,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MGA,encode,paired,False,0.6909405589103699
+977,EFO:0002067 TF ChIP-seq MIER1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MIER1,encode,paired,False,0.7461676597595215
+978,EFO:0002067 TF ChIP-seq MITF,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MITF,encode,single,False,0.9986672401428223
+979,EFO:0002067 TF ChIP-seq MLLT1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MLLT1,encode,paired,False,0.7123726010322571
+980,EFO:0002067 TF ChIP-seq MNT,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MNT,encode,paired,False,0.6763564944267273
+981,EFO:0002067 TF ChIP-seq MTA1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MTA1,encode,paired,False,0.7559935450553894
+982,EFO:0002067 TF ChIP-seq MTA2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MTA2,encode,paired,False,0.7650761008262634
+983,EFO:0002067 TF ChIP-seq MTA3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MTA3,encode,paired,False,0.7320027351379395
+984,EFO:0002067 TF ChIP-seq MXI1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MXI1,encode,single,False,0.9615965485572815
+985,EFO:0002067 TF ChIP-seq MYC,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MYC,encode,single,False,1.0358119010925293
+986,EFO:0002067 TF ChIP-seq MYC genetically modified (insertion) using CRISPR targeting H. sapiens MYC,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MYC,encode,paired,True,0.7483974099159241
+987,EFO:0002067 TF ChIP-seq MYNN,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,MYNN,encode,single,False,0.9493129253387451
+988,EFO:0002067 TF ChIP-seq NBN,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NBN,encode,paired,False,0.7579705119132996
+989,EFO:0002067 TF ChIP-seq NCOA1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NCOA1,encode,paired,False,0.7958565950393677
+990,EFO:0002067 TF ChIP-seq NCOR1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NCOR1,encode,paired,False,0.6930427551269531
+991,EFO:0002067 TF ChIP-seq NEUROD1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NEUROD1,encode,single,False,1.0804558992385864
+992,EFO:0002067 TF ChIP-seq NFATC3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NFATC3,encode,paired,False,0.764166533946991
+993,EFO:0002067 TF ChIP-seq NFE2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NFE2,encode,single,False,0.9422093033790588
+994,EFO:0002067 TF ChIP-seq NFE2 stably expressing C-terminal eGFP-tagged NFE2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NFE2,encode,paired,True,0.791631281375885
+995,EFO:0002067 TF ChIP-seq NFIC,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NFIC,encode,paired,False,0.6981591582298279
+996,EFO:0002067 TF ChIP-seq NFRKB,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NFRKB,encode,paired,False,0.813463032245636
+997,EFO:0002067 TF ChIP-seq NFYA genetically modified (insertion) using CRISPR targeting H. sapiens NFYA,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NFYA,encode,single,True,0.7262218594551086
+998,EFO:0002067 TF ChIP-seq NKRF,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NKRF,encode,paired,False,0.7450549006462097
+999,EFO:0002067 TF ChIP-seq NONO,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NONO,encode,paired,False,0.8359594941139221
+1000,EFO:0002067 TF ChIP-seq NR0B1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NR0B1,encode,paired,False,0.7410502433776855
+1001,EFO:0002067 TF ChIP-seq NR2C1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NR2C1,encode,paired,False,0.7046119570732117
+1002,EFO:0002067 TF ChIP-seq NR2C1 stably expressing C-terminal eGFP-tagged NR2C1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NR2C1,encode,paired,True,0.7335824370384216
+1003,EFO:0002067 TF ChIP-seq NR2C2 genetically modified (insertion) using CRISPR targeting H. sapiens NR2C2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NR2C2,encode,single,True,0.7981119751930237
+1004,EFO:0002067 TF ChIP-seq NR2C2 stably expressing C-terminal eGFP-tagged NR2C2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NR2C2,encode,single,True,0.6366416215896606
+1005,EFO:0002067 TF ChIP-seq NR2F1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NR2F1,encode,paired,False,0.775092601776123
+1006,EFO:0002067 TF ChIP-seq NR2F2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NR2F2,encode,single,False,0.8620637655258179
+1007,EFO:0002067 TF ChIP-seq NR2F6,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NR2F6,encode,single,False,0.8323673009872437
+1008,EFO:0002067 TF ChIP-seq NR4A1 stably expressing C-terminal eGFP-tagged NR4A1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NR4A1,encode,paired,True,0.74551922082901
+1009,EFO:0002067 TF ChIP-seq NRF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,NRF1,encode,paired,False,0.557276725769043
+1010,EFO:0002067 TF ChIP-seq PBX2 stably expressing C-terminal eGFP-tagged PBX2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,PBX2,encode,paired,True,0.7694199085235596
+1011,EFO:0002067 TF ChIP-seq PHF20,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,PHF20,encode,paired,False,0.7365843653678894
+1012,EFO:0002067 TF ChIP-seq PHF8,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,PHF8,encode,single,False,0.8206332325935364
+1013,EFO:0002067 TF ChIP-seq PKNOX1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,PKNOX1,encode,paired,False,0.67368084192276
+1014,EFO:0002067 TF ChIP-seq PML,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,PML,encode,single,False,0.8834584355354309
+1015,EFO:0002067 TF ChIP-seq POLR2A,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,POLR2A,encode,paired,False,0.759458601474762
+1016,EFO:0002067 TF ChIP-seq POLR2AphosphoS2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,POLR2AphosphoS2,encode,single,False,1.2719284296035767
+1017,EFO:0002067 TF ChIP-seq POLR2AphosphoS5,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,POLR2AphosphoS5,encode,single,False,1.4186197519302368
+1018,EFO:0002067 TF ChIP-seq POLR2B,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,POLR2B,encode,paired,False,0.7824667692184448
+1019,EFO:0002067 TF ChIP-seq POLR2G,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,POLR2G,encode,single,False,2.0446512699127197
+1020,EFO:0002067 TF ChIP-seq POLR2H stably expressing C-terminal eGFP-tagged POLR2H,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,POLR2H,encode,paired,True,0.6736092567443848
+1021,EFO:0002067 TF ChIP-seq PRDM10,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,PRDM10,encode,paired,False,0.6672884821891785
+1022,EFO:0002067 TF ChIP-seq RAD21,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,RAD21,encode,single,False,1.2329366207122803
+1023,EFO:0002067 TF ChIP-seq RAD21 genetically modified (insertion) using CRISPR targeting H. sapiens RAD21,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,RAD21,encode,paired,True,0.6996537446975708
+1024,EFO:0002067 TF ChIP-seq RAD51,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,RAD51,encode,paired,False,0.7685008645057678
+1025,EFO:0002067 TF ChIP-seq RB1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,RB1,encode,paired,False,0.8225354552268982
+1026,EFO:0002067 TF ChIP-seq RBFOX2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,RBFOX2,encode,single,False,1.26873779296875
+1027,EFO:0002067 TF ChIP-seq RBM17,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,RBM17,encode,single,False,1.2743581533432007
+1028,EFO:0002067 TF ChIP-seq RCOR1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,RCOR1,encode,single,False,0.7984618544578552
+1029,EFO:0002067 TF ChIP-seq REST,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,REST,encode,paired,False,0.7299304604530334
+1030,EFO:0002067 TF ChIP-seq REST genetically modified (insertion) using CRISPR targeting H. sapiens REST,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,REST,encode,paired,True,0.780738115310669
+1031,EFO:0002067 TF ChIP-seq RFX1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,RFX1,encode,paired,False,0.6859816312789917
+1032,EFO:0002067 TF ChIP-seq RNF2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,RNF2,encode,single,False,0.8719428777694702
+1033,EFO:0002067 TF ChIP-seq SAFB,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SAFB,encode,single,False,1.0520373582839966
+1034,EFO:0002067 TF ChIP-seq SAFB2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SAFB2,encode,single,False,1.139084815979004
+1035,EFO:0002067 TF ChIP-seq SIN3A,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SIN3A,encode,single,False,1.0979924201965332
+1036,EFO:0002067 TF ChIP-seq SIN3B,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SIN3B,encode,paired,False,0.8410826921463013
+1037,EFO:0002067 TF ChIP-seq SIX5,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SIX5,encode,single,False,1.1674801111221313
+1038,EFO:0002067 TF ChIP-seq SKIL,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SKIL,encode,paired,False,0.7350330948829651
+1039,EFO:0002067 TF ChIP-seq SMAD1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SMAD1,encode,single,False,0.9776855707168579
+1040,EFO:0002067 TF ChIP-seq SMAD2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SMAD2,encode,single,False,0.9434632062911987
+1041,EFO:0002067 TF ChIP-seq SMAD4 genetically modified (insertion) using CRISPR targeting H. sapiens SMAD4,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SMAD4,encode,paired,True,0.720896303653717
+1042,EFO:0002067 TF ChIP-seq SMAD5,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SMAD5,encode,single,False,0.9608269333839417
+1043,EFO:0002067 TF ChIP-seq SMARCA4,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SMARCA4,encode,paired,False,0.7394760251045227
+1044,EFO:0002067 TF ChIP-seq SMARCA5,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SMARCA5,encode,paired,False,0.7277631163597107
+1045,EFO:0002067 TF ChIP-seq SMARCC2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SMARCC2,encode,paired,False,0.7676258087158203
+1046,EFO:0002067 TF ChIP-seq SMARCE1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SMARCE1,encode,paired,False,0.7398307919502258
+1047,EFO:0002067 TF ChIP-seq SMC3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SMC3,encode,single,False,1.3644468784332275
+1048,EFO:0002067 TF ChIP-seq SOX6,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SOX6,encode,paired,False,0.7324685454368591
+1049,EFO:0002067 TF ChIP-seq SP1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SP1,encode,paired,False,0.7654118537902832
+1050,EFO:0002067 TF ChIP-seq SP1 genetically modified (insertion) using CRISPR targeting H. sapiens SP1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SP1,encode,single,True,0.742745578289032
+1051,EFO:0002067 TF ChIP-seq SPI1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SPI1,encode,single,False,1.3911668062210083
+1052,EFO:0002067 TF ChIP-seq SRF genetically modified (insertion) using CRISPR targeting H. sapiens SRF,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SRF,encode,single,True,0.7424814105033875
+1053,EFO:0002067 TF ChIP-seq SRSF9,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SRSF9,encode,single,False,1.172098994255066
+1054,EFO:0002067 TF ChIP-seq STAG1 genetically modified (insertion) using CRISPR targeting H. sapiens STAG1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,STAG1,encode,single,True,0.9183357954025269
+1055,EFO:0002067 TF ChIP-seq STAT5A,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,STAT5A,encode,single,False,0.8073445558547974
+1056,EFO:0002067 TF ChIP-seq SUPT5H,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,SUPT5H,encode,paired,False,0.7458620667457581
+1057,EFO:0002067 TF ChIP-seq TAF7,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TAF7,encode,single,False,1.1500465869903564
+1058,EFO:0002067 TF ChIP-seq TAF7 stably expressing C-terminal eGFP-tagged TAF7,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TAF7,encode,paired,True,0.7590504884719849
+1059,EFO:0002067 TF ChIP-seq TAF9B,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TAF9B,encode,paired,False,0.7239880561828613
+1060,EFO:0002067 TF ChIP-seq TAL1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TAL1,encode,paired,False,0.7490862011909485
+1061,EFO:0002067 TF ChIP-seq TARDBP,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TARDBP,encode,single,False,0.875562846660614
+1062,EFO:0002067 TF ChIP-seq TBL1XR1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TBL1XR1,encode,single,False,0.8442903161048889
+1063,EFO:0002067 TF ChIP-seq TCF12,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TCF12,encode,paired,False,0.7103191018104553
+1064,EFO:0002067 TF ChIP-seq TCF3 genetically modified (insertion) using CRISPR targeting H. sapiens TCF3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TCF3,encode,single,True,0.7727130651473999
+1065,EFO:0002067 TF ChIP-seq TEAD1 genetically modified (insertion) using CRISPR targeting H. sapiens TEAD1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TEAD1,encode,paired,True,0.760358452796936
+1066,EFO:0002067 TF ChIP-seq TEAD4,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TEAD4,encode,single,False,0.7910444736480713
+1067,EFO:0002067 TF ChIP-seq TFAP4 genetically modified (insertion) using CRISPR targeting H. sapiens TFAP4,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TFAP4,encode,single,True,0.800918459892273
+1068,EFO:0002067 TF ChIP-seq TFCP2 genetically modified (insertion) using CRISPR targeting H. sapiens TFCP2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TFCP2,encode,paired,True,0.7610214948654175
+1069,EFO:0002067 TF ChIP-seq TFDP1 genetically modified (insertion) using CRISPR targeting H. sapiens TFDP1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TFDP1,encode,single,True,0.7725210785865784
+1070,EFO:0002067 TF ChIP-seq TFDP1 stably expressing C-terminal eGFP-tagged TFDP1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TFDP1,encode,single,True,0.686795175075531
+1071,EFO:0002067 TF ChIP-seq TFE3 genetically modified (insertion) using CRISPR targeting H. sapiens TFE3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TFE3,encode,paired,True,0.7611032724380493
+1072,EFO:0002067 TF ChIP-seq THAP1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,THAP1,encode,single,False,1.4245359897613525
+1073,EFO:0002067 TF ChIP-seq THAP12 genetically modified (insertion) using CRISPR targeting H. sapiens THAP12,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,THAP12,encode,paired,True,0.7734336256980896
+1074,EFO:0002067 TF ChIP-seq TOE1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TOE1,encode,paired,False,0.7115976810455322
+1075,EFO:0002067 TF ChIP-seq TRIM24,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TRIM24,encode,paired,False,0.7081927061080933
+1076,EFO:0002067 TF ChIP-seq TRIM28,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,TRIM28,encode,paired,False,0.7611648440361023
+1077,EFO:0002067 TF ChIP-seq U2AF2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,U2AF2,encode,single,False,1.2891260385513306
+1078,EFO:0002067 TF ChIP-seq UBTF,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,UBTF,encode,single,False,0.8744702935218811
+1079,EFO:0002067 TF ChIP-seq USF1 genetically modified (insertion) using CRISPR targeting H. sapiens USF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,USF1,encode,single,True,0.8369629979133606
+1080,EFO:0002067 TF ChIP-seq USF2 genetically modified (insertion) using CRISPR targeting H. sapiens USF2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,USF2,encode,single,True,0.681108295917511
+1081,EFO:0002067 TF ChIP-seq VEZF1 genetically modified (insertion) using CRISPR targeting H. sapiens VEZF1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,VEZF1,encode,single,True,0.6542762517929077
+1082,EFO:0002067 TF ChIP-seq XRCC4,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,XRCC4,encode,single,False,2.3625569343566895
+1083,EFO:0002067 TF ChIP-seq XRCC5,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,XRCC5,encode,single,False,1.0818839073181152
+1084,EFO:0002067 TF ChIP-seq YY1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,YY1,encode,single,False,2.0809175968170166
+1085,EFO:0002067 TF ChIP-seq ZBTB1 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZBTB1,encode,single,True,0.8036295771598816
+1086,EFO:0002067 TF ChIP-seq ZBTB11,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZBTB11,encode,single,False,0.9554795026779175
+1087,EFO:0002067 TF ChIP-seq ZBTB11 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB11,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZBTB11,encode,paired,True,0.7504832744598389
+1088,EFO:0002067 TF ChIP-seq ZBTB12 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB12,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZBTB12,encode,paired,True,0.7808088064193726
+1089,EFO:0002067 TF ChIP-seq ZBTB17 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB17,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZBTB17,encode,paired,True,0.7335343956947327
+1090,EFO:0002067 TF ChIP-seq ZBTB2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZBTB2,encode,paired,False,0.7584373354911804
+1091,EFO:0002067 TF ChIP-seq ZBTB33,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZBTB33,encode,paired,False,0.7912142872810364
+1092,EFO:0002067 TF ChIP-seq ZBTB33 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB33,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZBTB33,encode,single,True,0.7409558892250061
+1093,EFO:0002067 TF ChIP-seq ZBTB40,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZBTB40,encode,paired,False,0.6905468106269836
+1094,EFO:0002067 TF ChIP-seq ZBTB40 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB40,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZBTB40,encode,single,True,0.6986982226371765
+1095,EFO:0002067 TF ChIP-seq ZBTB7A,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZBTB7A,encode,single,False,1.208380937576294
+1096,EFO:0002067 TF ChIP-seq ZBTB9 genetically modified (insertion) using CRISPR targeting H. sapiens ZBTB9,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZBTB9,encode,paired,True,0.7413772344589233
+1097,EFO:0002067 TF ChIP-seq ZC3H8,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZC3H8,encode,paired,False,0.7503007650375366
+1098,EFO:0002067 TF ChIP-seq ZEB2,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZEB2,encode,paired,False,0.7449125051498413
+1099,EFO:0002067 TF ChIP-seq ZFP36,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZFP36,encode,single,False,1.143924593925476
+1100,EFO:0002067 TF ChIP-seq ZFP91,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZFP91,encode,paired,False,0.7139805555343628
+1101,EFO:0002067 TF ChIP-seq ZFX genetically modified (insertion) using CRISPR targeting H. sapiens ZFX,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZFX,encode,single,True,0.6198107600212097
+1102,EFO:0002067 TF ChIP-seq ZKSCAN1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZKSCAN1,encode,single,False,1.0362964868545532
+1103,EFO:0002067 TF ChIP-seq ZKSCAN8 genetically modified (insertion) using CRISPR targeting H. sapiens ZKSCAN8,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZKSCAN8,encode,single,True,0.7075083255767822
+1104,EFO:0002067 TF ChIP-seq ZMIZ1,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZMIZ1,encode,single,False,0.9531635642051697
+1105,EFO:0002067 TF ChIP-seq ZMYM3,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZMYM3,encode,single,False,0.8098875880241394
+1106,EFO:0002067 TF ChIP-seq ZNF12 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF12,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF12,encode,single,True,0.8228415846824646
+1107,EFO:0002067 TF ChIP-seq ZNF121 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF121,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF121,encode,single,True,0.7805959582328796
+1108,EFO:0002067 TF ChIP-seq ZNF134 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF134,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF134,encode,paired,True,0.7654262781143188
+1109,EFO:0002067 TF ChIP-seq ZNF143 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF143,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF143,encode,single,True,0.7785401344299316
+1110,EFO:0002067 TF ChIP-seq ZNF146 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF146,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF146,encode,single,True,1.1091911792755127
+1111,EFO:0002067 TF ChIP-seq ZNF148 stably expressing C-terminal eGFP-tagged ZNF148,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF148,encode,single,True,0.727380096912384
+1112,EFO:0002067 TF ChIP-seq ZNF175 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF175,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF175,encode,single,True,0.7586915493011475
+1113,EFO:0002067 TF ChIP-seq ZNF184,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF184,encode,paired,False,0.7603538632392883
+1114,EFO:0002067 TF ChIP-seq ZNF197 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF197,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF197,encode,single,True,0.8466202616691589
+1115,EFO:0002067 TF ChIP-seq ZNF239 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF239,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF239,encode,paired,True,0.7505562901496887
+1116,EFO:0002067 TF ChIP-seq ZNF24,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF24,encode,paired,False,0.7610437273979187
+1117,EFO:0002067 TF ChIP-seq ZNF24 stably expressing C-terminal eGFP-tagged ZNF24,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF24,encode,paired,True,0.7622102499008179
+1118,EFO:0002067 TF ChIP-seq ZNF263 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF263,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF263,encode,single,True,0.8663104176521301
+1119,EFO:0002067 TF ChIP-seq ZNF274,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF274,encode,single,False,0.8948808908462524
+1120,EFO:0002067 TF ChIP-seq ZNF281 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF281,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF281,encode,paired,True,0.7336156368255615
+1121,EFO:0002067 TF ChIP-seq ZNF282,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF282,encode,paired,False,0.7545889616012573
+1122,EFO:0002067 TF ChIP-seq ZNF316,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF316,encode,paired,False,0.7226758599281311
+1123,EFO:0002067 TF ChIP-seq ZNF317 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF317,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF317,encode,single,True,0.7820757031440735
+1124,EFO:0002067 TF ChIP-seq ZNF318,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF318,encode,paired,False,0.816116452217102
+1125,EFO:0002067 TF ChIP-seq ZNF319 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF319,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF319,encode,paired,True,0.7530524730682373
+1126,EFO:0002067 TF ChIP-seq ZNF384,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF384,encode,single,False,1.01952064037323
+1127,EFO:0002067 TF ChIP-seq ZNF395 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF395,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF395,encode,single,True,0.6599109172821045
+1128,EFO:0002067 TF ChIP-seq ZNF407,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF407,encode,paired,False,0.7549965381622314
+1129,EFO:0002067 TF ChIP-seq ZNF431 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF431,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF431,encode,single,True,0.8988416790962219
+1130,EFO:0002067 TF ChIP-seq ZNF507 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF507,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF507,encode,paired,True,0.8188410401344299
+1131,EFO:0002067 TF ChIP-seq ZNF507 stably expressing C-terminal eGFP-tagged ZNF507,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF507,encode,paired,True,0.7451781034469604
+1132,EFO:0002067 TF ChIP-seq ZNF511 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF511,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF511,encode,single,True,0.9621068239212036
+1133,EFO:0002067 TF ChIP-seq ZNF512 stably expressing C-terminal eGFP-tagged ZNF512,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF512,encode,paired,True,0.7735694050788879
+1134,EFO:0002067 TF ChIP-seq ZNF584 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF584,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF584,encode,single,True,0.7588493227958679
+1135,EFO:0002067 TF ChIP-seq ZNF589 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF589,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF589,encode,single,True,0.7043750882148743
+1136,EFO:0002067 TF ChIP-seq ZNF592,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF592,encode,paired,False,0.6934133768081665
+1137,EFO:0002067 TF ChIP-seq ZNF639,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF639,encode,paired,False,0.7604506611824036
+1138,EFO:0002067 TF ChIP-seq ZNF639 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF639,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF639,encode,single,True,0.7275359034538269
+1139,EFO:0002067 TF ChIP-seq ZNF644 stably expressing C-terminal eGFP-tagged ZNF644,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF644,encode,single,True,0.7421042323112488
+1140,EFO:0002067 TF ChIP-seq ZNF7 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF7,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF7,encode,single,True,0.9929322600364685
+1141,EFO:0002067 TF ChIP-seq ZNF740 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF740,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF740,encode,single,True,0.8395931124687195
+1142,EFO:0002067 TF ChIP-seq ZNF740 stably expressing C-terminal eGFP-tagged ZNF740,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF740,encode,single,True,0.7609802484512329
+1143,EFO:0002067 TF ChIP-seq ZNF766 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF766,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF766,encode,single,True,0.6957311034202576
+1144,EFO:0002067 TF ChIP-seq ZNF778 genetically modified (insertion) using CRISPR targeting H. sapiens ZNF778,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF778,encode,paired,True,0.7747440338134766
+1145,EFO:0002067 TF ChIP-seq ZNF83 stably expressing C-terminal eGFP-tagged ZNF83,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZNF83,encode,single,True,0.7454000115394592
+1146,EFO:0002067 TF ChIP-seq ZSCAN29,.,TF ChIP-seq,EFO:0002067,K562,cell_line,adult,ZSCAN29,encode,paired,False,0.7692245244979858
