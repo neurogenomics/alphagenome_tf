@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "title: "AlphaGenome-TF expands cell type-specific transcription factor binding prediction."
+authors:
+  - family-names: Clark
+    given-names: Toby
+  - family-names: Skene
+    given-names: Nathan"
+message: "If you use AlphaGenome-TF, its variant scores or code in this repository, please cite our paper"
+license: Apache-2.0
+repository-code: "https://github.com/tobyclark/alphagenome_tf"
+keywords:
+  - genomics
+  - transcription factors
+  - ChIP-seq
+  - variant effect prediction
+  - AlphaGenome

@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Secrets & local environment
+.env
+.env.*
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+
+# Generated outputs & heavy local data
+outputs/
+results/
+checkpoints/
+logs/
+tmp_h5/
+*.h5
+*.bigWig
+*.bw
+*.fa
+*.fa.gz
+*.fai
+*.vcf
+*.vcf.gz
+*.tbi
+*.sqlite3
+
+# Base AlphaGenome checkpoint (downloaded separately via Kaggle)
+assets/all_folds/
+data/hepg2/
+data/k562/
+data/benchmarking/
+data/currin_caqtl/
+data/boris_vs_ctcf/
+data/jaspar/
+data/1000G*/
