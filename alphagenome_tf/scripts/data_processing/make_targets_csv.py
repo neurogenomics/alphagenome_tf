@@ -4,7 +4,7 @@ The output schema is:
 ``index,cell_type,TF,file_path``.
 
 Usage for datasets laid out as data/{cell_type}/{TF}/merged.h5:
-    python -m alphagenome_tf.scripts.data_processing.make_targets_csv discover \\
+    python -m alphagenome_tf.scripts.data_processing.make_targets_csv \\
         --data-dir data \\
         --out-file data/targets.csv \\
         --cell-types hepg2 k562
@@ -76,31 +76,25 @@ def _parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Generate targets.csv for build_training_splits.py."
     )
-    subparsers = parser.add_subparsers(dest="command", required=True)
-
-    discover = subparsers.add_parser(
-        "discover",
-        help="Discover data/{cell_type}/{TF}/merged.h5 files.",
-    )
-    discover.add_argument(
+    parser.add_argument(
         "--data-dir",
         default=str(DATA_PATH),
         help="Base data directory containing cell-type folders.",
     )
-    discover.add_argument(
+    parser.add_argument(
         "--out-file",
         "--output",
         dest="output",
         default=str(TARGETS_PATH),
         help="Output CSV path.",
     )
-    discover.add_argument(
+    parser.add_argument(
         "--cell-types",
         nargs="+",
         default=list(_DEFAULT_CELL_TYPES),
         help="Cell-type folders to include, in output order.",
     )
-    discover.add_argument(
+    parser.add_argument(
         "--merged-name",
         default="merged.h5",
         help="Merged HDF5 filename expected in each TF directory.",
