@@ -1,7 +1,7 @@
 """Run AG-TF locus inference for Figure 3A (CEBPB at ALB in HepG2 and K562).
 
-Saves predicted and observed tracks over ``chr4:73390000-73449904`` to a
-compact NPZ file so ``plot_fig3_panels.py`` can render Panel A on CPU.
+Saves predicted and observed tracks over ``chr4:73390000-73449904`` to an
+NPZ file so ``plot_fig3_panels.py`` can render Panel A on CPU.
 """
 
 from __future__ import annotations

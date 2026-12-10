@@ -1,7 +1,7 @@
 """Run AG-TF profile prediction and comparative ISM for Fig. 2F–G FOXA2 examples.
 
-Writes compact REF/ALT variant profile NPZ files (for Panel F) and REF/ALT
-first-order ISM NPZ files (for Panel G) so ``plot_fig2_panels.py`` can render
+Writes REF/ALT variant profile NPZ files (for Panel F) and REF/ALT
+ISM NPZ files (for Panel G) so ``plot_fig2_panels.py`` can render
 both panels on CPU without a checkpoint or hg38 FASTA.
 """
 

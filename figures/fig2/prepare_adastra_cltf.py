@@ -1,8 +1,7 @@
 """Prepare filtered, overlapping ADASTRA CLTF tables for HepG2 and K562.
 
-Pure-Python replacement for the preparation cells of the legacy
-``adastra_exp.ipynb`` notebook. Keeps TFs present in both AG-TF and base
-AlphaGenome with at least 20 ASB sites and computes ``delta_es = es_mean_alt - es_mean_ref``.
+Keeps TFs present in both AG-TF and base AlphaGenome with at least 20 ASB sites
+and computes ``delta_es = es_mean_alt - es_mean_ref`` to quantify ASB effects.
 """
 
 from __future__ import annotations

@@ -1,8 +1,7 @@
 # Figure 1 & Supplementary Figures S1–S3
 
 Panel A (architecture schematic) was drawn manually.
-All quantitative panels can be regenerated on CPU from the data tables in
-`figure_data/fig1/`:
+To regenerate Figure 1 panels using data in `figure_data/fig1/`, run:
 
 ```bash
 python -m figures.fig1.plot_fig1_panels

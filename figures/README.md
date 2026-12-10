@@ -3,23 +3,21 @@
 Every main figure directory (`fig1/`–`fig5/`) contains both its main panels and
 any supplementary figures produced by the same analysis workflow:
 
-- **Fast CPU replotting (`plot_fig*_panels.py`)**: Reads the compact gzipped
-  source data shipped in `figure_data/` and reproduces all quantitative panels
-  in seconds on CPU with no GPU, checkpoints, or API keys.
+- **Fast CPU replotting (`plot_fig*_panels.py`)**: Reads the data in `figure_data/` and reproduces all quantitative panels
+  without rerunning GPU inference or API access.
 - **Full upstream compute (`run_*.py`)**: Reruns model inference, API queries,
   and raw-score aggregation from upstream data (see each figure's `README.md`).
 
-To regenerate all quantitative CPU panels in one command:
+To regenerate all panels in one command:
 
 ```bash
 python -m figures.plot_all
 ```
 
-Outputs are written under `outputs/figures/fig1/` through `outputs/figures/fig5/`.
-Hand-formatted manuscript composites and schematics (1A, 2A, 4A, 4B, 5A) are not
-generated programmatically.
+Outputs are written under `outputs/figures/fig*/`.
+Manually drawn schematics (1A, 2A, 4A, 4B, 5A) are not generated here.
 
-## Master Figure Map
+## Figure Map
 
 | Folder | Main Panels | Aligned Supplement | CPU Plot Script |
 | --- | --- | --- | --- |

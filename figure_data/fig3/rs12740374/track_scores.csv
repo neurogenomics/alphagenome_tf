@@ -1,0 +1,6 @@
+rank,index,cell_type,TF,file_path,track_idx,centre_lfc,abs_centre_lfc,motif_status
+1,33,hepg2,CEBPB,data/hepg2/CEBPB/merged.h5,33,3.1198356,3.1198356,matched
+2,32,hepg2,CEBPA,data/hepg2/CEBPA/merged.h5,32,2.99473,2.99473,matched
+3,35,hepg2,CEBPG,data/hepg2/CEBPG/merged.h5,35,2.7497797,2.7497797,matched
+4,34,hepg2,CEBPD,data/hepg2/CEBPD/merged.h5,34,2.7089481,2.7089481,matched
+5,106,hepg2,HLF,data/hepg2/HLF/merged.h5,106,1.6604908,1.6604908,matched

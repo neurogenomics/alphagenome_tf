@@ -1,7 +1,7 @@
-"""Run test-set evaluation and decoder latency benchmarks for Fig. 1C–D and S1–S2.
+"""Run test set evaluation and decoder latency benchmarks for Fig. 1C–D and S1–S2.
 
 Wraps the core ``alphagenome_tf`` evaluation and latency scripts so all Figure 1
-quantitative inputs can be regenerated from one entry point.
+inputs can be regenerated with one command.
 """
 
 from __future__ import annotations

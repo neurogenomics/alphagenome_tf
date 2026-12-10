@@ -195,9 +195,6 @@ def main() -> None:
         file=sys.stderr,
     )
     raise SystemExit(1)
-  if args.narrowpeak_manifest is not None and not args.targets_csv.is_file():
-    print(f'Error: targets CSV not found: {args.targets_csv}', file=sys.stderr)
-    raise SystemExit(1)
 
   predictions = pd.read_csv(args.predictions_csv)
   required = {

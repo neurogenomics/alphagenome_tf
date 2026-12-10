@@ -1,18 +1,10 @@
-"""Plot maximum-across-tracks background sensitivity by ancestry, matching D.
+"""Plot maximum-across-tracks background sensitivity by ancestry, matching Fig. 5D.
 
 Run from the repository root with:
   python -m figures.fig5.plot_score_exceedance
 
 Replot cached curves without reading HDF5 matrices:
   python -m figures.fig5.plot_score_exceedance --input results/fig5/max_track_score_exceedance.csv
-
-Each autosomal variant-haplotype pair contributes its maximum absolute score
-change across all tracks. No backgrounds are median-aggregated and zero changes
-are retained. D's pooled tail cutoffs are included exactly in the threshold grid;
-both strict exceedance and inclusive tail counts are cached.
-The figure shows approximate score-change quantiles over the full percentile
-range, with a symmetric-log score axis that is linear below 0.0005 LFC.
-Quantiles are limited to the cached threshold range and resolution.
 """
 
 from __future__ import annotations

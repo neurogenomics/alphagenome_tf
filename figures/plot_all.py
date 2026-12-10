@@ -80,6 +80,8 @@ def main(cli_args: list[str] | None = None) -> int:
           str(args.data_dir / "fig5"),
           "--output-dir",
           str(args.output_dir / "fig5"),
+          "--dpi",
+          str(args.dpi),
       ]),
   }
   for name in args.figures:

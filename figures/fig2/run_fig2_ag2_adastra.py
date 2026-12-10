@@ -1,9 +1,6 @@
 """Score ADASTRA CLTF with the default AlphaGenome 2 CHIP_TF variant scorer.
-
-Run with the caqtl_benchmarking notebook environment (v2 SDK, pandas, pyarrow,
-python-dotenv). Reads the API key from the environment or the repo's .env.
+Reads the API key from the environment or the repo's .env (see AlphaGenome documentation).
 Rerun with the same labels, selection, and output path to resume automatically.
-Only run one process per output path.
 """
 
 import argparse

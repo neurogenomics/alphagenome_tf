@@ -1,8 +1,7 @@
 # Figure 4 & Supplementary Figures S7–S9
 
 Panels A and B (schematics of caQTL distance classes and peak-interval scoring)
-are hand-formatted in the manuscript composite. All quantitative panels can be
-regenerated on CPU from `figure_data/fig4/`:
+were drawn manually. To regenerate all other panels on CPU from `figure_data/fig4/`, run:
 
 ```bash
 python -m figures.fig4.plot_fig4_panels
@@ -29,7 +28,7 @@ python -m figures.fig4.plot_fig4_panels
 
 ## Panel map
 
-| Panel | Description | Compact data | Plot output |
+| Panel | Description | Plotting data | Plot output |
 | --- | --- | --- | --- |
 | 4C | Overlapping caQTL effects vs. centre TF and AG1 ATAC | `pair_summary.csv.gz` | `overlap_tf_vs_atac.png` |
 | 4D | Per-TF Pearson correlations on overlapping caQTLs | `per_tf_correlations.csv.gz`, `pair_summary.csv.gz` | `overlapping_pearson_histogram.png` |

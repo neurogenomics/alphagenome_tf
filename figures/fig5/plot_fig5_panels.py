@@ -10,11 +10,26 @@ import argparse
 from pathlib import Path
 import subprocess
 import sys
+from types import SimpleNamespace
 
 import matplotlib
 
 matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import pandas as pd
 
+from alphagenome_tf.scripts.interpret_variant import _plot_ism
+from alphagenome_tf.scripts.interpret_variant_background import _plot_four_state_ism
+from alphagenome_tf.vep.motif_matching import load_ism
+from alphagenome_tf.vep.variants import SNP
+from alphagenome_tf.visualisation.interpretation import (
+    apply_figure2_style,
+    format_variant_locus_figure,
+)
+from alphagenome_tf.visualisation.plotting import (
+    load_variant_tracks,
+    plot_variant_tracks,
+)
 from alphagenome_tf.visualisation.style import apply_plot_style
 from figures.common import (
     DEFAULT_FIGURE_DATA_DIR,
@@ -24,7 +39,7 @@ from figures.common import (
 from figures.fig5 import plot_background_effect_distance
 
 
-ALL_PANELS = ("5b", "5c", "5d")
+ALL_PANELS = ("5b", "5c", "5d", "5ef")
 
 
 def plot_5b(data_dir: Path, output_dir: Path) -> Path:
@@ -89,6 +104,73 @@ def plot_5d(data_dir: Path, output_dir: Path) -> Path:
   return out_stem.with_suffix(".png")
 
 
+def plot_5ef(data_dir: Path, output_dir: Path, dpi: int = 300) -> list[Path]:
+  """Plot rs2120692 VEP and comparative ISM panels on hg38 and HG02465 h1."""
+  case_dir = data_dir / "rs2120692"
+  if not (case_dir / "hg38" / "chr16_86607416_G_A.npz").exists():
+    print(f"Skipping Fig. 5E–F (cached inputs not found under {case_dir})")
+    return []
+
+  apply_figure2_style()
+  variant = SNP(
+      chrom="chr16", pos=86607416, snp_id="rs2120692", ref_allele="G", alt_allele="A"
+  )
+  track = SimpleNamespace(track_idx=689, TF="NFE2", cell_type="k562")
+  motifs_path = case_dir / "nfe2_motifs.meme"
+  outputs: list[Path] = []
+
+  for npz_name, png_name in (
+      ("hg38_vep.npz", "hg38_vep.png"),
+      ("HG02465_vep.npz", "HG02465_vep.png"),
+  ):
+    vep_npz = case_dir / npz_name
+    if vep_npz.exists():
+      tracks = load_variant_tracks(vep_npz)
+      figure = plot_variant_tracks(tracks, fig_width=8, max_num_tracks=1)
+      interval = tracks.plot_interval
+      format_variant_locus_figure(
+          figure,
+          f"{interval.chromosome}:{interval.start:,}-{interval.end:,} "
+          f"({interval.width:,} bp)",
+      )
+      out = output_dir / png_name
+      figure.savefig(out, dpi=dpi, bbox_inches="tight", facecolor="white")
+      plt.close(figure)
+      outputs.append(out)
+
+  loaded_isms = []
+  for sub, out_name in (("hg38", "hg38_ism.png"), ("personal", "HG02465_ism.png")):
+    sub_dir = case_dir / sub
+    ref_ism = load_ism(sub_dir / "chr16_86607416_G_A.npz", "ref")
+    alt_ism = load_ism(sub_dir / "chr16_86607416_G_A_alt.npz", "alt")
+    loaded_isms.extend((ref_ism, alt_ism))
+    motif_matches = pd.read_csv(sub_dir / "motif_matches.csv")
+    out = output_dir / out_name
+    _plot_ism(
+        out,
+        track,
+        variant,
+        ref_ism,
+        alt_ism,
+        motif_matches,
+        motifs_path,
+        dpi=dpi,
+    )
+    outputs.append(out)
+
+  four_state_out = output_dir / "four_state_ism.png"
+  _plot_four_state_ism(
+      four_state_out,
+      variant.pos,
+      *loaded_isms,
+      reference_label="hg38",
+      personal_label="HG02465",
+      dpi=dpi,
+  )
+  outputs.append(four_state_out)
+  return outputs
+
+
 def parse_args(cli_args: list[str] | None = None) -> argparse.Namespace:
   parser = argparse.ArgumentParser(description=__doc__)
   parser.add_argument(
@@ -100,6 +182,7 @@ def parse_args(cli_args: list[str] | None = None) -> argparse.Namespace:
   parser.add_argument(
       "--panels", nargs="+", choices=ALL_PANELS, default=list(ALL_PANELS)
   )
+  parser.add_argument("--dpi", type=int, default=300)
   return parser.parse_args(cli_args)
 
 
@@ -113,6 +196,8 @@ def main(cli_args: list[str] | None = None) -> int:
     written.append(plot_5c(args.data_dir, args.output_dir))
   if "5d" in args.panels:
     written.append(plot_5d(args.data_dir, args.output_dir))
+  if "5ef" in args.panels:
+    written.extend(plot_5ef(args.data_dir, args.output_dir, args.dpi))
   for path in written:
     print(f"Wrote {path}")
   return 0

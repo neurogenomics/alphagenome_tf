@@ -66,36 +66,58 @@ def plot_1b(data_dir: Path, output_dir: Path, dpi: int) -> Path | None:
   return out
 
 
-def plot_1c(data_dir: Path, output_dir: Path, dpi: int) -> Path:
-  data = _load_agtf_eval(data_dir)
-  fig, ax = plt.subplots(figsize=(6, 4))
-  sns.histplot(
-      data=data,
-      x="test_pearson",
-      hue="cell_type",
-      bins=30,
-      palette=CELL_TYPE_COLOURS,
-      alpha=0.5,
-      ax=ax,
-  )
-  ax.get_legend().set_title("Cell Type")
-  ax.set_xlabel(r"Pearson $r$")
-  ax.text(
-      0.05,
-      0.95,
-      (
-          "Mean Pearson $r$:\n"
-          f"HepG2: {data.loc[data['cell_type'] == 'HepG2', 'test_pearson'].mean():.3f}\n"
-          f"K562: {data.loc[data['cell_type'] == 'K562', 'test_pearson'].mean():.3f}\n"
-          f"Overall: {data['test_pearson'].mean():.3f}"
-      ),
-      transform=ax.transAxes,
-      verticalalignment="top",
-  )
-  out = output_dir / "per_track_correlations.png"
-  fig.savefig(out, dpi=dpi, bbox_inches="tight")
-  plt.close(fig)
+def _plot_pearson_histogram(
+    data: pd.DataFrame,
+    *,
+    group: str,
+    legend_title: str,
+    legend_order: tuple[str, str],
+    mean_order: tuple[str, str],
+    colours: dict[str, str],
+    out: Path,
+    dpi: int,
+) -> Path:
+  means = data.groupby(group)["test_pearson"].mean()
+  annotation = ["Mean Pearson $r$:"]
+  annotation.extend(f"{name}: {means.get(name, float('nan')):.3f}" for name in mean_order)
+  annotation.append(f"Overall: {data['test_pearson'].mean():.3f}")
+
+  # The manuscript notebook used Matplotlib defaults for these two panels.
+  with plt.style.context("default"):
+    fig, ax = plt.subplots(figsize=(6, 4))
+    sns.histplot(
+        data=data,
+        x="test_pearson",
+        hue=group,
+        hue_order=legend_order,
+        bins=30,
+        palette=colours,
+        alpha=0.5,
+        edgecolor="black",
+        ax=ax,
+    )
+    ax.get_legend().set_title(legend_title)
+    ax.set_xlabel(r"Pearson $r$")
+    ax.text(
+        0.05, 0.95, "\n".join(annotation),
+        transform=ax.transAxes, verticalalignment="top",
+    )
+    fig.savefig(out, dpi=dpi, bbox_inches="tight")
+    plt.close(fig)
   return out
+
+
+def plot_1c(data_dir: Path, output_dir: Path, dpi: int) -> Path:
+  return _plot_pearson_histogram(
+      _load_agtf_eval(data_dir),
+      group="cell_type",
+      legend_title="Cell Type",
+      legend_order=("HepG2", "K562"),
+      mean_order=("HepG2", "K562"),
+      colours=CELL_TYPE_COLOURS,
+      out=output_dir / "per_track_correlations.png",
+      dpi=dpi,
+  )
 
 
 def plot_1d(
@@ -110,38 +132,16 @@ def plot_1d(
       "Seen" if (ct, tf) in seen_pairs else "Unseen"
       for ct, tf in zip(data["cell_type"], data["TF"])
   ]
-  overlap_colours = {
-      "Seen": palette["bluish_green"],
-      "Unseen": palette["purple"],
-  }
-  fig, ax = plt.subplots(figsize=(6, 4))
-  sns.histplot(
-      data=data,
-      x="test_pearson",
-      hue="Overlap Status",
-      bins=30,
-      palette=overlap_colours,
-      alpha=0.5,
-      ax=ax,
+  return _plot_pearson_histogram(
+      data,
+      group="Overlap Status",
+      legend_title="Training overlap",
+      legend_order=("Unseen", "Seen"),
+      mean_order=("Seen", "Unseen"),
+      colours={"Seen": palette["bluish_green"], "Unseen": palette["purple"]},
+      out=output_dir / "per_track_correlations_overlap.png",
+      dpi=dpi,
   )
-  ax.get_legend().set_title("Training overlap")
-  ax.set_xlabel(r"Pearson $r$")
-  ax.text(
-      0.05,
-      0.95,
-      (
-          "Mean Pearson $r$:\n"
-          f"Seen: {data.loc[data['Overlap Status'] == 'Seen', 'test_pearson'].mean():.3f}\n"
-          f"Unseen: {data.loc[data['Overlap Status'] == 'Unseen', 'test_pearson'].mean():.3f}\n"
-          f"Overall: {data['test_pearson'].mean():.3f}"
-      ),
-      transform=ax.transAxes,
-      verticalalignment="top",
-  )
-  out = output_dir / "per_track_correlations_overlap.png"
-  fig.savefig(out, dpi=dpi, bbox_inches="tight")
-  plt.close(fig)
-  return out
 
 
 def plot_1e_and_s3(data_dir: Path, output_dir: Path) -> list[Path]:

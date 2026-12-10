@@ -1,7 +1,4 @@
-"""Generate Figure 4 (C–H) and Supplementary Figures S7, S8, S9 on CPU.
-
-Pure-Python replacement for the Marimo notebook ``analysis/plot_fig4.py``.
-"""
+"""Generate Figure 4 (C–H) and Supplementary Figures S7, S8, S9 on CPU."""
 
 from __future__ import annotations
 
@@ -357,7 +354,7 @@ def plot_s7(data_dir: Path, output_dir: Path, dpi: int) -> Path:
       va="top",
   )
   ax.set_xlabel("caQTL effect size")
-  ax.set_ylabel("NFIA peak-interval predicted effect")
+  ax.set_ylabel("NFIA predicted effect")
   out = output_dir / "S7_NFIA_tf_vs_caqtl.png"
   fig.savefig(out, dpi=dpi, bbox_inches="tight")
   plt.close(fig)

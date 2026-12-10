@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from io import BytesIO
 from pathlib import Path
 import re
 from typing import Any
@@ -142,7 +143,7 @@ def _plot_locus(
 
 
 def _plot_ism(
-    output: Path,
+    output: Path | BytesIO,
     track: Any,
     variant: SNP,
     ref_ism: Any,
@@ -193,7 +194,10 @@ def _plot_ism(
       motif_reverse_complement=motif_reverse_complement,
       motif_note=motif_note,
   )
-  figure.savefig(output, dpi=dpi, bbox_inches="tight", facecolor="white")
+  figure.savefig(
+      output, dpi=dpi, bbox_inches="tight", facecolor="white",
+      format="png" if isinstance(output, BytesIO) else None,
+  )
   plt.close(figure)
 
 

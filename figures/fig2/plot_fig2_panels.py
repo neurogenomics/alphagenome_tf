@@ -75,6 +75,7 @@ FOXA2_VARIANTS = (
 )
 
 
+@plt.style.context("default")
 def plot_2b(data_dir: Path, output_dir: Path, dpi: int) -> Path:
   data = read_csv_table(data_dir, "adastra_cltf_per_tf.csv")
   fig, ax = plt.subplots(figsize=(4, 4))
@@ -222,7 +223,7 @@ def plot_2cd(data_dir: Path, output_dir: Path, dpi: int) -> list[Path]:
               rotation=90,
               fontsize=9,
           )
-      ax.axhline(0.5, color="black", linestyle="--", linewidth=1, zorder=0)
+      ax.axhline(0.5, color="black", linestyle="--", linewidth=1, zorder=3)
       ax.set_xticks(x, cell_order)
       ax.set_xlabel("")
       ax.set_title(title, pad=12)
@@ -256,6 +257,7 @@ def plot_2cd(data_dir: Path, output_dir: Path, dpi: int) -> list[Path]:
   ]
 
 
+@plt.style.context("default")
 def plot_2e(data_dir: Path, output_dir: Path, dpi: int) -> Path:
   data = read_csv_table(data_dir, "FOXA2_cltf.csv")
   r_val = data["delta_es"].corr(data["prediction_ft"])
@@ -414,6 +416,8 @@ def plot_2g(data_dir: Path, output_dir: Path, dpi: int) -> list[Path]:
   return outputs
 
 
+# Match the paper's typography so the AG1 annotation fits the square axes.
+@plt.style.context("default")
 def plot_s4(data_dir: Path, output_dir: Path, dpi: int) -> Path:
   plot_data = read_csv_table(data_dir, "adastra_cltf_ag2_vs_ag1.csv")
   fig, ax = plt.subplots(figsize=(4, 4))

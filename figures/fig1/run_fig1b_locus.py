@@ -1,6 +1,6 @@
 """Run AG-TF locus inference for Figure 1B (APOC3/APOA1 in HepG2).
 
-Saves a compact NPZ containing the predicted and measured tracks over
+Saves an NPZ file containing the predicted and measured tracks over
 ``chr11:116810000-116849936`` so ``plot_fig1_panels.py`` can render Panel B
 without a GPU or raw signal HDF5 files.
 """

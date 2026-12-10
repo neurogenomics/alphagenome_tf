@@ -2,8 +2,8 @@
 
 The personalized FASTAs were generated from biallelic SNPs only. This script
 therefore ignores indels, structural variants, and multiallelic records. The
-focal panel SNP is excluded because scoring explicitly installs its reference
-and alternate alleles after extracting the personalized sequence context.
+SNP at the centre of each window is skipped as this will be tested with REF 
+and ALT either way.
 """
 
 from __future__ import annotations

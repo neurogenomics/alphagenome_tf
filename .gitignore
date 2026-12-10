@@ -37,7 +37,7 @@ tmp_h5/
 *.tbi
 *.sqlite3
 
-# Base AlphaGenome checkpoint (downloaded separately via Kaggle)
+# Base AlphaGenome checkpoint (downloaded separately via Kaggle/HF)
 assets/all_folds/
 data/hepg2/
 data/k562/

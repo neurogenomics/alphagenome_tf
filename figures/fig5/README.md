@@ -1,8 +1,7 @@
 # Figure 5: Personal Genomic Backgrounds
 
-Panel A (schematic of scoring the same focal edit on hg38 and personal
-haplotypes) is hand-formatted in the manuscript composite. Quantitative panels
-5B, 5C, and 5D can be regenerated on CPU from `figure_data/fig5/`:
+Panel A was drawn manually. To regenerate panels 5B–5F
+on CPU, using data from `figure_data/fig5/`, run:
 
 ```bash
 python -m figures.fig5.plot_fig5_panels
@@ -11,9 +10,7 @@ python -m figures.fig5.plot_fig5_panels
 ## Upstream pipeline (1000 Genomes personal haplotypes)
 
 1. **Generate personalized haplotype FASTAs and score focal variants**:
-   Use the sanitized Slurm templates in `docs/cluster_templates/`:
-   `make_fasta_and_score.sbatch` → `score_snps_1000G.sbatch` →
-   `submit_merges_1000G.sh` / `merge_scores_1000G.sbatch`.
+   See notes in docs on how to do this, but it makes more sense to start from the public variant effect scores.
 2. **Summarize modifier counts and distance-stratified background effects**:
    ```bash
    python -m figures.fig5.calculate_modifier_counts
@@ -30,12 +27,12 @@ python -m figures.fig5.plot_fig5_panels
 
 ## Panel map
 
-| Panel | Description | Upstream script(s) | Compact data | Plot output |
+| Panel | Description | Upstream script(s) | Plotting data | Plot output |
 | --- | --- | --- | --- | --- |
 | 5B | Background SNP counts per 1 Mb window by superpopulation | `calculate_modifier_counts.py` | `modifier_snp_count_histogram.csv.gz` | `modifier_snp_count_histogram.png` |
 | 5C | Score-change exceedance by superpopulation | `plot_score_exceedance.py` | `max_track_score_exceedance.csv.gz` | `score_exceedance.png` |
 | 5D | Top-1% background sensitivity by distance to nearest SNP | `calculate_background_effect_distance*.py` | `background_effect_by_distance_confidence.csv.gz` | `background_effect_by_distance.png` |
-| 5E–F | NFE2 binding profiles and ISM for rs2120692 (hg38 vs. HG02465 h1) | `run_fig5ef_rs2120692.py` | Model checkpoint + personal FASTA + JASPAR motifs | `rs2120692/...` |
+| 5E–F | NFE2 binding profiles and ISM for rs2120692 (hg38 vs. HG02465 h1) | `run_fig5ef_rs2120692.py` | `rs2120692/{hg38_vep.npz, HG02465_vep.npz, hg38/*, personal/*, nfe2_motifs.meme}` | `hg38_vep.png`, `HG02465_vep.png`, `hg38_ism.png`, `HG02465_ism.png`, `four_state_ism.png` |
 
 `calculate_background_effect_distance_enrichment.py` computes the ≤64 bp
 enrichment test reported in the manuscript text.
