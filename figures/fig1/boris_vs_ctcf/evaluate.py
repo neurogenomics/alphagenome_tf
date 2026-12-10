@@ -22,7 +22,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import average_precision_score, roc_auc_score, roc_curve
+from sklearn.metrics import roc_auc_score, roc_curve
 from sklearn.model_selection import GroupKFold
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
@@ -90,8 +90,7 @@ def summarise(scores, y, weights):
     rows = []
     for name, score in scores.items():
         lo, hi = interval(lambda w: roc_auc_score(y, score, sample_weight=w), weights)
-        rows.append({'score': name, 'auroc': roc_auc_score(y, score), 'lower_95': lo, 'upper_95': hi,
-                     'auprc': average_precision_score(y, score)})
+        rows.append({'score': name, 'auroc': roc_auc_score(y, score), 'lower_95': lo, 'upper_95': hi})
     return pd.DataFrame(rows)
 
 
@@ -215,10 +214,8 @@ def evaluate(sites, out, bootstrap=1000):
     plot(raw, y, out / 'roc_curves')
     plot_adjusted(adjusted_table, out / 'auroc_adjusted')
 
-    fmt = {'auroc': '{:.3f}'.format, 'lower_95': '{:.3f}'.format,
-           'upper_95': '{:.3f}'.format, 'auprc': '{:.3f}'.format}
-    print(f'{len(y):,} CTCF sites, {y.sum():,} with a BORIS peak ({y.mean():.1%}; '
-          f'AUPRC chance level); {len(chrom)} chromosomes')
+    fmt = {col: '{:.3f}'.format for col in ('auroc', 'lower_95', 'upper_95')}
+    print(f'{len(y):,} CTCF sites, {y.sum():,} with a BORIS peak ({y.mean():.1%}); {len(chrom)} chromosomes')
     print('\nRaw tracks\n' + raw_table.to_string(index=False, formatters=fmt))
     print('\nAdjusted (out-of-fold)\n' + adjusted_table.to_string(index=False, formatters=fmt))
     print(f'\nAdding BORIS: AUROC {gain():+.3f} (95% chromosome-bootstrap interval {lo:+.3f} to {hi:+.3f}); '
