@@ -1,0 +1,22 @@
+{
+  "custom_heads": [
+    "chip_tf_901"
+  ],
+  "head_configs": {
+    "chip_tf_901": {
+      "source": "predefined",
+      "type": "GENOME_TRACKS",
+      "name": "chip_tf_901",
+      "output_type": "CHIP_TF",
+      "resolutions": [
+        128
+      ],
+      "apply_squashing": false,
+      "bundle": "CHIP_TF"
+    }
+  },
+  "save_full_model": false,
+  "save_minimal_model": false,
+  "use_encoder_output": false,
+  "use_transformer_output_only": true
+}
