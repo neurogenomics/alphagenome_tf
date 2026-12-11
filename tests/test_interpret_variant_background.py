@@ -120,13 +120,14 @@ def test_local_sequence_validation_rejects_ambiguous_bases() -> None:
 
 
 @pytest.mark.parametrize("skip_ism", [False, True])
+@pytest.mark.parametrize("background_label", [None, "custom label"])
 def test_run_reports_full_background_and_isolated_effects(
-    tmp_path: Path, monkeypatch, skip_ism: bool
+    tmp_path: Path, monkeypatch, skip_ism: bool, background_label: str | None
 ) -> None:
   checkpoint = tmp_path / "checkpoint"
   checkpoint.mkdir()
   reference_fasta = tmp_path / "hg38.fa"
-  personal_fasta = tmp_path / "sample_h1.fa"
+  personal_fasta = tmp_path / "sample_h1.fa.gz"
   motifs = tmp_path / "motifs.txt"
   for path in (reference_fasta, personal_fasta, motifs):
     path.touch()
@@ -144,8 +145,6 @@ def test_run_reports_full_background_and_isolated_effects(
       "chr1:5:A:G",
       "--personal_fasta",
       str(personal_fasta),
-      "--background_label",
-      "sample h1",
       "--tf",
       "ATF2",
       "--cell_type",
@@ -162,14 +161,15 @@ def test_run_reports_full_background_and_isolated_effects(
       "128",
       "--batch_size",
       "1",
-  ])
+  ] + (["--background_label", background_label] if background_label else []))
   for width in (0, -1, float("nan"), float("inf")):
     args.fig_width = width
     with pytest.raises(ValueError, match="finite and positive"):
       script.run(args)
   args.fig_width = 8
   args.skip_ism = skip_ism
-  output_dir = args.output_root / "chr1_5_A_G_ATF2_hepg2" / "sample_h1"
+  expected_label = "sample_h1" if background_label is None else "custom_label"
+  output_dir = args.output_root / "chr1_5_A_G_ATF2_hepg2" / expected_label
   if skip_ism:
     motifs.unlink()
     output_dir.mkdir(parents=True)
@@ -262,16 +262,19 @@ def test_run_reports_full_background_and_isolated_effects(
       lambda *args, **kwargs: locus_calls.append((args, kwargs)),
   )
   monkeypatch.setattr(script, "_plot_ism", lambda *_args, **_kwargs: None)
+  four_state_labels = []
   monkeypatch.setattr(
-      script, "_plot_four_state_ism", lambda *_args, **_kwargs: None
+      script, "_plot_four_state_ism",
+      lambda *_args, **kwargs: four_state_labels.append(kwargs["personal_label"]),
   )
   monkeypatch.setattr(
       script, "_plot_interaction", lambda *_args, **_kwargs: None
   )
 
   output = script.run(args)
+  assert output == output_dir
   assert [call[0][0].name for call in locus_calls] == [
-      "hg38_vep.png", "sample_h1_vep.png"
+      "hg38_vep.png", f"{expected_label}_vep.png"
   ]
   assert all(call[1]["fig_width"] == 8 for call in locus_calls)
   assert score_batch_sizes == [1, 1]
@@ -284,6 +287,7 @@ def test_run_reports_full_background_and_isolated_effects(
     assert not (output / "personal").exists()
     return
 
+  assert four_state_labels == [background_label or "sample_h1"]
   summary = pd.read_csv(output / "summary.csv").iloc[0]
   assert summary.hg38_lfc == 2.0
   assert summary.personal_lfc == 1.0

@@ -1,4 +1,4 @@
-"""Interpret one focal SNP on hg38 and a personal haplotype background."""
+"""Interpret a variant on hg38 and a personal haplotype background."""
 
 from __future__ import annotations
 
@@ -226,7 +226,11 @@ def build_parser() -> argparse.ArgumentParser:
   parser.add_argument("--checkpoint_dir", type=Path, required=True)
   parser.add_argument("--variant", type=parse_variant, required=True)
   parser.add_argument("--personal_fasta", type=Path, required=True)
-  parser.add_argument("--background_label", required=True)
+  parser.add_argument(
+      "--background_label",
+      help="Label for personal-background outputs and plots (default: personal "
+      "FASTA filename without its extension). Does not affect scoring.",
+  )
   parser.add_argument("--tf", required=True)
   parser.add_argument("--cell_type", required=True)
   parser.add_argument("--reference_fasta", type=Path, default=HG38_PATH)
@@ -316,7 +320,15 @@ def run(args: argparse.Namespace) -> Path:
   stem = (
       f"{variant.chrom}_{variant.pos}_{variant.ref_allele}_{variant.alt_allele}"
   )
-  background_label = _safe_name(args.background_label)
+  personal_label = args.background_label
+  if personal_label is None:
+    fasta = args.personal_fasta
+    if fasta.suffix.lower() == ".gz":
+      fasta = fasta.with_suffix("")
+    personal_label = fasta.stem
+  background_label = _safe_name(personal_label)
+  if background_label.lower() == "hg38":
+    raise ValueError("The label 'hg38' is reserved; set a different --background_label")
   output_dir = (
       args.output_root / f"{stem}_{args.tf}_{args.cell_type}" / background_label
   )
@@ -593,7 +605,7 @@ def run(args: argparse.Namespace) -> Path:
       variant.pos,
       *loaded,
       reference_label="hg38",
-      personal_label=args.background_label,
+      personal_label=personal_label,
       dpi=args.dpi,
   )
   if modifier is not None and interaction is not None:

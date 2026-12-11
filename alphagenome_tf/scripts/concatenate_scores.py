@@ -1,13 +1,10 @@
-#!/usr/bin/env python
 """
 Concatenate multiple scored SNP HDF5 files into a single file.
 
 Auto-detects order from filenames (e.g., scored_0_1000000.h5 before scored_1000000_2000000.h5).
-Supports both legacy dense `logD2` format and sparse per-peak format.
-Uses streaming to handle large files with low memory usage.
 
 Example:
-    python -m borzoi_chip.scripts.concatenate_scores scored_*.h5 final_scored.h5
+    python -m alphagenome_tf.scripts.concatenate_scores scored_*.h5 final_scored.h5
 """
 
 import argparse

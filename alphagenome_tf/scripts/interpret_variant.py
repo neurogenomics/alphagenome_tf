@@ -1,4 +1,4 @@
-"""Score and interpret one variant across the strongest affected ChIP tracks."""
+"""Score and interpret a variant across the strongest affected ChIP tracks."""
 
 from __future__ import annotations
 

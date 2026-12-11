@@ -1,7 +1,7 @@
 # Figure 5: Personal Genomic Backgrounds
 
 Panel A was drawn manually. To regenerate panels 5B–5F
-on CPU, using data from `figure_data/fig5/`, run:
+on CPU using data from `figure_data/fig5/`, run:
 
 ```bash
 python -m figures.fig5.plot_fig5_panels
@@ -9,8 +9,10 @@ python -m figures.fig5.plot_fig5_panels
 
 ## Upstream pipeline (1000 Genomes personal haplotypes)
 
-1. **Generate personalized haplotype FASTAs and score focal variants**:
-   See notes in docs on how to do this, but it makes more sense to start from the public variant effect scores.
+1. **Generate personalized haplotype FASTAs**:
+   Follow the [personal FASTA guide](../../docs/variant_scoring.md#build-a-personal-fasta)
+   to download the phased chr16 VCF and build the `HG02465` haplotypes for panels
+   5E–F (this isn't needed if you use the precomputed data).
 2. **Summarize modifier counts and distance-stratified background effects**:
    ```bash
    python -m figures.fig5.calculate_modifier_counts
@@ -22,7 +24,7 @@ python -m figures.fig5.plot_fig5_panels
 3. **Run case-study interpretation for rs2120692 (Panels 5E–F)**:
    ```bash
    python -m figures.fig5.run_fig5ef_rs2120692 \
-     --personal-fasta /path/to/HG02465_h1.fa
+      --personal-fasta data/1000G/HG02465/HG02465.h1.fa
    ```
 
 ## Panel map

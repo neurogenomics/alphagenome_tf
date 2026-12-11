@@ -1,4 +1,4 @@
-"""Compute benchmark metrics from compact canonical predictions."""
+"""Compute benchmark metrics from a saved predictions.csv"""
 
 from __future__ import annotations
 

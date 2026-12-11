@@ -1,4 +1,4 @@
-"""Plot reference and alternate ChIP predictions around one variant."""
+"""Plot reference and alternate ChIP-seq predictions around a variant."""
 
 from __future__ import annotations
 

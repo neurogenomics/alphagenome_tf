@@ -1,4 +1,4 @@
-"""Validate compact benchmark prediction shards and create predictions.csv."""
+"""Joins benchmark predictions into a single predictions.csv."""
 
 from __future__ import annotations
 

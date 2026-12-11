@@ -1,4 +1,4 @@
-# Calculates per-track test set metrics for a trained checkpoint.
+"""Calculates per-track test set metrics for a trained checkpoint."""
 from __future__ import annotations
 
 import argparse

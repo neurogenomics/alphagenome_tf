@@ -1,4 +1,4 @@
-"""Select benchmark labels and write one deduplicated inference VCF."""
+"""Select benchmark labels and write a deduplicated VCF for inference."""
 
 from __future__ import annotations
 

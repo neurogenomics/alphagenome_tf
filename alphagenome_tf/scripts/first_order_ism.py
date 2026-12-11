@@ -1,4 +1,4 @@
-"""Run local first-order ISM for selected tracks at one variant."""
+"""Run local first-order ISM for selected tracks at a variant."""
 
 from __future__ import annotations
 

@@ -1,7 +1,7 @@
 """Build harmonised hg38 benchmark label tables.
 
-Reads the three benchmark sources, lifts the two hg19 sources to hg38 in one
-combined pass, and writes one parquet per benchmark.
+Reads the three benchmark sources, lifts the two hg19 sources to hg38,
+and writes one parquet per benchmark.
 
 Example:
   python alphagenome_tf/scripts/build_labels.py \

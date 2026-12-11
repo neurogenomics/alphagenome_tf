@@ -1,4 +1,4 @@
-"""Infer compact benchmark prediction shards without writing score HDF5 files."""
+"""Score benchmark prediction shards."""
 
 from __future__ import annotations
 

@@ -1,3 +1,4 @@
+"""Train the AlphaGenome-TF ChIP-seq head"""
 from __future__ import annotations
 
 import argparse
@@ -27,16 +28,11 @@ def main() -> None:
         "--targets", type=Path, required=True, help="Path to CSV file with head specs."
     )
     parser.add_argument(
-        "--output_dir",
-        type=Path,
-        required=True,
-        help="Directory to save trained model.",
-    )
-    parser.add_argument(
         "--checkpoint_dir",
         type=Path,
         required=True,
-        help="Directory to save checkpoints during training.",
+        help="Output directory for head-only checkpoints: best/ (lowest validation loss) "
+        "and last/ (latest epoch).",
     )
     parser.add_argument(
         "--batch_size", type=int, default=1, help="Training batch size per device."

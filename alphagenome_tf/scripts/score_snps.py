@@ -1,3 +1,4 @@
+"""Score a set of SNPs from a VCF file"""
 from __future__ import annotations
 
 import argparse

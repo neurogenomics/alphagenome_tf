@@ -1,4 +1,4 @@
-"""Plot fine-tuned ChIP predictions against measured signal at one locus."""
+"""Plot fine-tuned ChIP predictions against measured signal at a locus."""
 
 from __future__ import annotations
 
