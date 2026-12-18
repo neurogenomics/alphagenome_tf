@@ -1,0 +1,75 @@
+---
+title: Supplementary Information
+subtitle: Specialising AlphaGenome for cell-type specific transcription factor binding enables in-depth exploration of regulatory variant effects
+lang: en-GB
+format: html
+crossref:
+  custom:
+    - kind: float
+      key: suppfig
+      latex-env: suppfig
+      reference-prefix: Supplementary Fig. S
+      space-before-numbering: false
+---
+
+::: {#suppfig-decoder-latency}
+![](figs/supplement/decoder_inference_latency.png)
+
+**Inference latency with and without the decoder.** Per-sequence inference latency on an 80GB NVIDIA A100 GPU with the 1-bp decoder enabled or bypassed.
+:::
+
+::: {#suppfig-shared-track-concordance}
+![](figs/supplement/scatter_base_vs_chip.png)
+
+**Profile prediction performance on shared tracks.** Test set Pearson correlations between predicted and observed ChIP-seq signal for tracks predicted by both AG1 and AG-TF. Each point represents one TF–cell type pair, with the dashed line indicating equal performance.
+:::
+
+::: {#suppfig-boris-adjusted}
+![](figs/supplement/auroc_adjusted.svg){fig-alt="Dot-and-whisker plot comparing out-of-fold AUROC for four BORIS binding classifiers"}
+
+**BORIS binding classification against stronger baselines in K562.** The baseline logistic regression used measured CTCF ChIP-seq and ATAC-seq signals, CTCF peak width, and the scores, spacing, and relative orientation of the two strongest non-overlapping CTCF position weight matrix matches. Points show AUROC from pooled out-of-fold predictions on held-out chromosomes with 95% chromosome-bootstrap confidence intervals for each model.
+:::
+
+::: {#suppfig-ag2-vs-ag1}
+![](figs/supplement/adastra_cltf_ag2_vs_ag1.png)
+
+**AG1 and AG2 performance on TF-specific allele-specific binding.** Each point represents a TF–cell line pair in HepG2 or K562 with at least 20 ADASTRA variants scored by both models. For each pair, Pearson correlations between predicted scores and observed effect sizes were calculated on the same variants for both models. Mean Pearson $r$ across the plotted pairs was 0.516 for AG1 and 0.508 for AG2. The AG1 mean differs from that in the AG-TF comparison as it was recalculated on the variants scored by AG2.
+:::
+
+::: {#suppfig-asb-spearman}
+![](figs/supplement/cross_cell_line_adastra_spearman.png)
+
+**ASB prediction in matched and mismatched cell types.** Spearman correlations between AG-TF variant scores and ADASTRA ASB effect sizes in HepG2 (left) and K562 (right), for TFs predicted in both cell types with sufficient ASB variants. Each point represents one TF. $P$ values are from two-sided Wilcoxon signed-rank tests comparing matched and mismatched predictions.
+:::
+
+::: {#suppfig-cebp-motifs}
+![](figs/supplement/cebp_ism/S6_combined.png)
+
+**Predicted effects of rs12740374 on C/EBP binding in HepG2.** AG-TF predictions for the reference and alternate alleles (left) and comparative ISM contribution scores with the matched motif (right) for CEBPA, CEBPG and CEBPD, from top to bottom.
+:::
+
+::: {#suppfig-nfia-caqtl}
+![](figs/supplement/NFIA_tf_vs_caqtl.png)
+
+**NFIA variant effects for peak-overlapping caQTLs.** Scatterplot of AG-TF variant scores for HepG2 NFIA against observed caQTL effect sizes for variants overlapping their associated peak. Pearson $r = 0.616$ and Spearman $\rho = 0.736$.
+:::
+
+::: {#suppfig-tf-centre-vs-peak}
+![](figs/supplement/proximal_distal_pearson_tf_centre_vs_peak.png)
+
+**Variant-centred and peak-centred TF scoring for proximal and distal caQTLs.** Pearson correlations between observed caQTL effect sizes and the signed score of the strongest predicted HepG2 TF effect for each variant–peak pair. Variant-centred scores are more concordant for proximal pairs, while peak-centred scores are more concordant for distal pairs.
+:::
+
+::: {#suppfig-atac-centre-vs-peak}
+![](figs/supplement/proximal_distal_pearson_atac_centre_vs_peak.png)
+
+**Variant-centred and peak-centred ATAC-seq scoring for proximal and distal caQTLs.** Pearson correlations between AG1 HepG2 ATAC-seq variant scores and observed caQTL effect sizes, split by variant–peak distance. Variant-centred scores have a slightly higher correlation for proximal pairs, while peak-centred scores have a higher correlation for distal pairs.
+:::
+
+<!--
+Draft figure, not currently cited or numbered.
+Panels: ../analysis/figs/ancestry_reference_diffs/ancestry_reference_diffs_boxplot.png
+and ../analysis/figs/ancestry_reference_diffs/ancestry_reference_diffs_proportion.png
+
+**Ancestry-reference differences.** Agreement between variant-effect scores computed in hg38 and personal genome backgrounds. For each variant, we averaged variant scores across haplotypes within a superpopulation to get a single score for each variant per TF. Agreement with the reference was summarised as the maximum absolute difference across all tracks. **(A)** Distribution of maximum absolute differences for each superpopulation. **(B)** Proportion of variants with a maximum absolute difference of at least 0.01 log2FC. Distributions were closely aligned across superpopulations, indicating that the aggregate robustness of predicted variant effects to genetic background was similar among the sampled groups.
+-->
