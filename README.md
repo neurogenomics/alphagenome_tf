@@ -30,7 +30,7 @@ Optional extras:
 
 > **Base AlphaGenome weights**: Inference and training require Google DeepMind's base `all_folds` AlphaGenome checkpoint in addition to the fine-tuned head shipped in `assets/alphagenome_tf/best/`. See [`assets/README.md`](assets/README.md) for Kaggle download instructions.
 
-## Reproducing Paper Figures (CPU-only)
+## Reproducing Paper Figures
 
 Every panel (except schematics) in Figures 1–5 and Supplementary Figures S1–S9 can be regenerated without GPU from the saved data in `figure_data/`:
 
